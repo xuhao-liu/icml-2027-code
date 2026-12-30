@@ -1,0 +1,1 @@
+python3 pack.py 0 > /tmp/pk.txt; N=$(head -1 /tmp/pk.txt | cut -d' ' -f2); rm -f /tmp/pkall; i=0; while [ $i -lt $N ]; do python3 pack.py $i | tail -n +2 | tr -d '\n' >> /tmp/pkall; i=$((i+1)); done; split -b 8000 -d /tmp/pkall /tmp/pkp_; ls /tmp/pkp_* | wc -l; md5sum /tmp/pkall

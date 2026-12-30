@@ -1,0 +1,3 @@
+"""weights of the Humanoid-GPT MLP as npz"""
+from look import load,arr; import numpy as np
+g=load('/data/private/user8/opensource/mimic/third_party/Humanoid-GPT/storage/ckpts/pns_wo_priv216.onnx'); I={t.name:arr(t) for t in g.initializer}; N=['mlp.0','mlp.2','mlp.4','mean_head']; np.savez('/data/private/user8/opensource/icml_exec_rate/pilot11/hnet.npz',**{f'w{i}':I[k+'.weight'] for i,k in enumerate(N)},**{f'b{i}':I[k+'.bias'] for i,k in enumerate(N)}); print({k:v.shape for k,v in I.items()})

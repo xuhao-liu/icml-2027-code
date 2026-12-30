@@ -1,0 +1,12 @@
+import numpy as np,glob,collections
+I=np.concatenate([np.load(f'posthoc/x/qg_inv_{i}.npy') for i in range(6)]); T,law,q=I[:,5],I[:,6],np.minimum(I[:,7],60); e=np.abs(q-T); print('inverse',len(I),'law median %.3f'%np.median(np.abs(law-T)),'quality gain median %.3f 95%% %.2f'%(np.median(e),np.quantile(e,.95)),'unreachable by its forecast %.3f'%np.isinf(I[:,7]).mean(),'law closer %.3f'%(np.abs(law-T)<e).mean())
+def pairs(key,T,F,cap):
+    G=collections.defaultdict(list); [G[k].append(i) for i,k in enumerate(key)]; P=np.array([(i,j) for v in G.values() for i in v for j in v if i<j]); dT=T[P[:,0]]-T[P[:,1]]; o=[]
+    for f in F: d=f[P[:,0]]-f[P[:,1]]; b=np.abs(dT)>cap; o+=['median err of difference %.3f direction %.3f'%(np.median(np.abs(d-dT)),(np.sign(d[b])==np.sign(dT[b])).mean())]
+    return len(P),o
+print(pairs([tuple(r[[0,2,3,4]]) for r in I],T,(law,q,np.minimum(I[:,8],60)),1.)); p=np.minimum(I[:,8],60); e3=np.abs(p-T); print('three-moment inverse median %.3f 95%% %.2f unreachable %.3f, law closer %.3f'%(np.median(e3),np.quantile(e3,.95),np.isinf(I[:,8]).mean(),(np.abs(law-T)<e3).mean())); fin=np.isfinite(I[:,7]); print('quality gain where finite: n',fin.sum(),'median %.3f'%np.median(e[fin]),'law there %.3f'%np.median(np.abs(law-T)[fin]))
+for f in(.05,.1,.2,.4,.7,1.): z=I[:,4]==f; print('  step',f,'law %.3f quality gain %.3f three-moment %.3f'%(np.median(np.abs(law-T)[z]),np.median(e[z]),np.median(e3[z])))
+M=np.load('posthoc/x/qg_math.npy'); ex=M[:,3]; ok=(ex>1)&(ex<=400); print('math rebuild',np.abs(M[ok,4]-M[ok,5]).max()); qq=np.minimum(M[:,6],1e4); e=np.abs(qq-ex)
+print('controlled',ok.sum(),'law %.3f quality gain %.3f; unreachable %.3f'%(np.median(np.abs(M[ok,4]-ex[ok])),np.median(e[ok]),np.isinf(M[ok,6]).mean()),'at counts below 2^10: %.3f, above: %.3f'%(np.median(e[ok&(ex<10)]),np.median(e[ok&(ex>=10)])), 'law closer (>=3 bits) %.3f'%(np.abs(M[:,4]-ex)<e)[ok&(ex>=3)].mean())
+print(pairs([tuple(r[[0,7,2,1]]) if 0 else r[8]*1e0+r[1]*1e-3 for r in M[ok]],ex[ok],(M[ok,4],qq[ok],np.minimum(M[ok,7],1e4)),.5))
+p=np.minimum(M[:,7],1e4); e3=np.abs(p-ex); print('three-moment controlled median %.3f 95%% %.2f unreachable %.3f law closer (>=3 bits) %.3f; below 2^10 %.3f'%(np.median(e3[ok]),np.quantile(e3[ok],.95),np.isinf(M[ok,7]).mean(),(np.abs(M[:,4]-ex)<e3)[ok&(ex>=3)].mean(),np.median(e3[ok&(ex<10)]))); fin=ok&np.isfinite(M[:,6]); print('quality gain where finite: n',fin.sum(),'median %.3f'%np.median(e[fin]))

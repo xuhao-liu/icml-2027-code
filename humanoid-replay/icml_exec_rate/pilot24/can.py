@@ -1,0 +1,3 @@
+import sys,glob,torch,numpy as np
+pre=sys.argv[1]; F=[torch.load(f,weights_only=False) for f in sorted(glob.glob(pre+'_[0-9][0-9].pt'))]; Ns=F[0]['Ns']; ok=[a['J0']<.1 for a in F]; cat=lambda g:torch.cat([g(a)[o].float() for a,o in zip(F,ok)]); print('clips',len(F),'windows',len(cat(lambda a:a['J0'])),'start',round(1e4*float(cat(lambda a:a['J0']).mean()),1),'one step',round(1e4*float(cat(lambda a:a['step']).mean()),1)); print(' '*10,' '.join(f'{n:6d}' for n in Ns))
+for k in F[0]['rec']: v=cat(lambda a:a['rec'][k]).mean(0); op=[float(cat(lambda a:a['op'][k][i]).mean()) for i in (0,1)] if k in F[0]['op'] else None; print(f'{k:10s}',' '.join(f'{1e4*x:6.1f}' for x in v.tolist()),'' if op is None else f'| open directions {op[0]:.1f}, coding distortion {1e4*op[1]:.1f}')

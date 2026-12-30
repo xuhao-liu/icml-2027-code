@@ -1,0 +1,8 @@
+cells 900 used 875 pairs 1702 typical |difference| 10.1 bits, max 364
+M6a PASS mean 0.025 median 0.012 max 0.138
+M6b PASS direction 1.0000 of 1531
+M6c PASS median 0.0185 max 0.141 below bound by more than .02: 0
+   bound cell median 0.864 difference: median 0.261 direction 1.000
+   gauss cell median 15.395 difference: median 7.879 direction 0.950
+   slope cell median 9.754 difference: median 15.111 direction 0.948
+   against integer N*, counts of at least 8: median 0.0198 max 0.263 ; all cells max 0.565

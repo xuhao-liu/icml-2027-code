@@ -1,0 +1,5 @@
+#!/bin/sh
+case "${CUDA_VISIBLE_DEVICES-unset}" in ""|2|3) ;; *) echo "refused: only physical GPU 2 or 3 (or CUDA_VISIBLE_DEVICES= for CPU); other cards need the user to grant them for this run" >&2; exit 3;; esac
+R=/home/user8/borderline_run_storage/rejoin_learn_20261222
+export PYTHONNOUSERSITE=1 PYTHONDONTWRITEBYTECODE=1 OMP_NUM_THREADS=4 WARP_CACHE_PATH=/data/private/user8/opensource/icml_exec_rate/.warp PYTHONPATH=$R/site:$R
+exec /data/private/user8/envs/hymotion310/bin/python "$@"

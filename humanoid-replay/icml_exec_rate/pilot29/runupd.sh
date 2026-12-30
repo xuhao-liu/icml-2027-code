@@ -1,0 +1,2 @@
+export CUDA_VISIBLE_DEVICES=2 MB=5 SRC=../lafan_g1_20261227/lafA.npz LM=30 WG=.2
+for u in .3 0 .03; do export UPD=$u; for t in n h; do if [ $t = h ]; then export TRK=h; ../py2 cand.py 0 20 1500 rjxh.pt uh_$u .25/0 8 4,.6*4,.3*4,0/2/8 8,.6*8,.3*8,0/2/8 > uh_$u.log 2>&1; else unset TRK; ../py2 cand.py 0 20 1500 rjx.pt un_$u .8/.3 8 4,.6*4,.3*4,0/2/8 8,.6*8,.3*8,0/2/8 > un_$u.log 2>&1; fi; done; done

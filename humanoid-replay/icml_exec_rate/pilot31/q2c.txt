@@ -1,0 +1,12 @@
+TRK=h NRUN=4 NHID=4096 RANK=1536 LR=6e-4 MASK=ref t14_h.log tr3.py r2h_ref.pt 50000 /dev/shm/xr31/bh4
+TRK=h NRUN=4 NHID=4096 RANK=1536 LR=6e-4 MASK=e t15_h.log tr3.py r2h_noe.pt 50000 /dev/shm/xr31/bh4
+TRK=h GB=2048 g9_h.log gen_e.py /dev/shm/xr31/eh 21 40 r2h_b2.pt
+TRK=h X=1 te_h.log tr_e.py pe_h.pt 30000 /dev/shm/xr31/eh
+TRK=h SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 SEED=100 AB=1 M0=2 b3y_6b100_h.log edit7.py 0 60 1500 b3y_s0100_h r2h_s0.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=.003,rf=4,upd=3
+TRK=h SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 SEED=201 AB=1 M0=2 b3y_6b201_h.log edit7.py 0 60 1500 b3y_s0201_h r2h_s0.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=.003,rf=4,upd=3
+TRK=h SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 SEED=202 AB=1 M0=2 b3y_6b202_h.log edit7.py 0 60 1500 b3y_s0202_h r2h_s0.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=.003,rf=4,upd=3
+TRK=h SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 SEED=100 AB=1 M0=2 b3y_6a100_h.log edit7.py 0 60 1500 b3y_s0100_h r2h_s0.pt "24 1 2" mb=1,irl=1,wg=3,r=.5,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=.003,rf=4,upd=3
+TRK=h SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 SEED=201 AB=1 M0=2 b3y_6a201_h.log edit7.py 0 60 1500 b3y_s0201_h r2h_s0.pt "24 1 2" mb=1,irl=1,wg=3,r=.5,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=.003,rf=4,upd=3
+TRK=h SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 SEED=100 AB=2 M0=2 b3y_7a100_h.log edit7.py 0 60 1500 b3y_abla100_h r2h_c2.pt "24 1 2" mb=1,irl=1,wg=3,r=.5,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=.003,rf=4,upd=3,js=0,ab=js mb=1,irl=1,wg=3,r=.5,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=.003,rf=4,upd=3,rf=0,ab=rf
+TRK=h SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 SEED=201 AB=2 M0=2 b3y_7a201_h.log edit7.py 0 60 1500 b3y_abla201_h r2h_c2.pt "24 1 2" mb=1,irl=1,wg=3,r=.5,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=.003,rf=4,upd=3,js=0,ab=js mb=1,irl=1,wg=3,r=.5,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=.003,rf=4,upd=3,rf=0,ab=rf
+NZ=1,5 SRC=../lafan_g1_20261227/htc.npz RP=4 J1=1 M0=1 smn.log edit9.py 0 4 1500 smn r2_c2.pt "2 1 1" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=0.03,rf=0

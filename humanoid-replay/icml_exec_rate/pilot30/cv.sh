@@ -1,0 +1,4 @@
+#!/bin/sh
+date; for f in m0_100-0 m0_100-1 m0_100-2 m0_100-3 m0_400-0 m0_400-1; do [ -f $f.log ] || continue; echo "== $f"; grep -aE "geometric|Error|error" $f.log | sed -E 's/pelvis offset rms cm: repeatable/rep/; s/robot-steps per window/steps/; s/replay-to-replay/r2r/; s/ \[[^]]*\]//; s/ +\|/ |/g' | cut -c1-170; done; for f in cS3 cSh3 cT3 cTh3 cS4 cSh4 cT4 cTh4; do [ -f $f.log ] && echo "$f $(tail -n 1 $f.log | cut -c1-120)"; done
+for f in m0_400-2 m0_400-3 m0_1600-0 ckh ckm csth cstm; do [ -f $f.log ] && grep -aE "geometric|kept|Error" $f.log | sed -E "s/^/$f: /; s/pelvis offset rms cm: repeatable/rep/; s/robot-steps per window/steps/; s/replay-to-replay/r2r/; s/ \[[^]]*\]//; s/ +\|/ |/g" | cut -c1-170; done
+for f in R Rh H Hh Q Qh; do [ -f $f.log ] && echo "$f $(grep -a ' s ' $f.log | tail -n 1 | cut -c1-120)"; done

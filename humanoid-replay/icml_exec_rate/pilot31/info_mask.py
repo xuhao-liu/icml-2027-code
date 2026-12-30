@@ -1,0 +1,2 @@
+"""info_fix.py with a strict mask: the response is a constant matrix (no reference, state or error input) and the clamping of the feedback in the replay is not used."""
+import sys; H='/data/private/user8/opensource/icml_exec_rate/pilot31/'; src=open(H+'info_fix.py').read(); a="e,o,c=s.lin(R,sel[:,None].expand(-1,s.W),1,hh); return e[:,0],o[:,0],c"; assert src.count(a)==1; src=src.replace(a,"e,o,c=s.lin(R,sel[:,None].expand(-1,s.W),1,hh); c['sat']=torch.ones_like(c['sat']); return e[:,0],o[:,0],c"); exec(compile(src,H+'info_fix.py','exec'),globals())

@@ -1,0 +1,16 @@
+# Pilot 4: how much feedback does a humanoid tracker really use? (fixed 2026-12-26 before any result)
+Why. The data-rate theorem says a linear plant needs only sum over unstable modes of log2|lambda| bits of feedback per step. For an upright humanoid (inverted pendulum, omega about 3.6 rad/s) that is about 5 bits/s per horizontal axis. A neural tracker reads about 100 numbers 50 times a second. If the feedback that matters is a few directions at a few bits, the network does not have to run in the control loop: its nominal actions and a thin feedback law can be computed ahead, in one batch.
+System: G1, MuJoCo Warp, frozen HoloMotion v2.0. 64 held-out clips (val.npz and HumanTracker), 20 s each, that the full policy completes without pushes.
+Nominal: one run of the full policy, giving states and actions over time.
+Deviation z (67 numbers): body rotation error (3), joint angle error (29), base linear velocity error (3), angular velocity error (3), joint velocity error (29). No horizontal position.
+Feedback law: action = nominal action + K_t z, K_t of rank r. Joint PD control at 250 Hz stays on in every arm, as in the original policy.
+Arms: full (the network in the loop); open (nominal actions only); J-r (K_t = finite-difference derivative of the frozen network at the nominal state, truncated to rank r); R-r (K_t from reduced-rank regression on 256 perturbed runs of the full policy). r in 1,2,3,4,6,8,12,29.
+Disturbance: start noise 0.02 rad and a random horizontal velocity kick of 0.4 m/s every 3 s; 8 kick seeds per clip, same kicks for all arms.
+Score: completion (no fall: height error over 25 cm or tilt error over 1 rad).
+GO: some r <= 6 (J or R) stays within 3 points of full, and open is at least 30 points below full.
+Then: quantize the r numbers to b bits at f Hz and find the smallest rate that stays within 3 points of full; compare with the data-rate bound computed from the linearised loop. Second tracker (SONIC, CPU).
+STOP if even r = 29 loses more than 10 points for both J and R (the feedback is not linear), or if open is within 10 points of full (PD alone is enough, no feedback question).
+Addendum 1 (2026-12-26 02:03, after seeing only full 99.8% and open 0.0%). Linear Policy Net (arXiv 2602.18312) already precomputes time-varying linear feedback, truncates it by plain SVD (rank 14 for walking, 18 to 22 for agile motion) and updates it at 10 to 15 Hz. So low rank by itself is not new. Added arm: P-r, plain SVD of the network derivative with no scaling, which is their method. The line goes on only if some r <= 6 stays within 3 points of full AND plain SVD needs at least 3 times that rank to do the same. Otherwise stop: the result would repeat theirs.
+
+Result 2026-12-26 02:09: STOPPED by the first stop rule. Full 99.8%, open 0.0%, R-29 0.0%, J-29 0.0% (all lower ranks of R also 0.0%). Remaining J ranks were not run.
+Diagnostic (diag.py): on held-out kicks the regression law explains 98 to 99% of the action deviation while the base velocity error is small and 88% overall, yet with no kick and no noise the robot falls after a median 6.1 s (open 5.1 s). So a good one-step linear fit is not enough in closed loop. The derivative law taken with the nominal memory explains only 6%: the policy's memory carries most of the feedback. Not tested: exploration noise or DAgger when fitting the law.

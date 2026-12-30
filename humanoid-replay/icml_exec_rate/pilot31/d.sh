@@ -1,0 +1,1 @@
+for f in "$@"; do [ -e $f ] && grep -h "geo" $f | sed "s/mb=1,irl=1,wg=3,r=.5,upd=3,cj=1,chk=8,nb=4,//; s/mb=1,irl=1,wg=3,r=.5,upd=3,//; s/mb=1,irl=1,wg=3,upd=3,//" | awk -v f=$f '{print f": "$0}' | cut -c1-210; done

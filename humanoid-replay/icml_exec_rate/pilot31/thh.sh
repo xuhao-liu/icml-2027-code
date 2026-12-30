@@ -1,0 +1,1 @@
+cd /data/private/user8/opensource/icml_exec_rate/pilot31; export CUDA_VISIBLE_DEVICES= FT=6 TT=32 TRK=h SRC=../lafan_g1_20261227/lafA.npz; ../py2 fcpu.py theory.py 0 6 1500 r2h_c2.pt .003,.03,.3 > thh2.log 2>&1

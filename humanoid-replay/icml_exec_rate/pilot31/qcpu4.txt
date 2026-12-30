@@ -1,0 +1,12 @@
+FT=24 TT=12 TRK=h SRC=../lafan_g1_20261227/g1m.npz i7a_h.log info_anti.py 0 43 1000 i7a_h r2h_ref.pt 1 vec J1 J2 J4 J8 R4 off s64:nd=3,sg=1,rho=1 s64:nd=8,sg=1,rho=1 s64:nd=3,sg=.3,rho=1
+FT=24 TT=12 TRK=h SRC=../lafan_g1_20261227/g1m.npz i7b_h.log info_anti.py 0 43 1000 i7b_h r2h_ref.pt 1 vec a64:nd=3,sg=1,rho=1 a64:nd=8,sg=1,rho=1 a64:nd=3,sg=.3,rho=1 a64:nd=8,sg=1,rho=.3 a64:nd=3,sg=1,rho=.3 a64:nd=3,sg=.3,rho=.3 a16:nd=3,sg=1,rho=1
+FT=24 TT=12 TRK=h SRC=../lafan_g1_20261227/g1m.npz i7c_h.log info_fix.py 0 43 1000 i7c_h r2h_ref.pt 1 vec J1 J2 J4 J8 R4 off s64:nd=3,sg=1,rho=1 s64:nd=8,sg=1,rho=1 s64:nd=3,sg=.3,rho=1
+FT=24 TT=12 TRK=h SRC=../lafan_g1_20261227/g1m.npz c3_i_h.log info_mask.py 0 43 1000 c3_i_h r2ch_1000_0.3.pt 1 vec J1 J2 J4 J8 R4 off s64:nd=3,sg=1,rho=1 s64:nd=8,sg=1,rho=1 s16:nd=3,sg=1,rho=1 S64:nd=8,sg=1,rho=.3
+FT=24 TT=12 
+FT=24 TT=12 SRC=../lafan_g1_20261227/g1m.npz c3_i.log info_mask.py 0 43 1000 c3_i r2cm_1000_0.3.pt 1 vec J1 J2 J4 J8 R4 off s64:nd=3,sg=1,rho=1 s64:nd=8,sg=1,rho=1 s16:nd=3,sg=1,rho=1 S64:nd=8,sg=1,rho=.3
+FT=24 TT=12 SRC=../lafan_g1_20261227/g1m.npz i7a.log info_anti.py 0 43 1000 i7a r2_ref.pt 1 vec J1 J2 J4 J8 R4 off s64:nd=3,sg=1,rho=1 s64:nd=8,sg=1,rho=1 s64:nd=3,sg=.3,rho=1
+FT=24 TT=12 SRC=../lafan_g1_20261227/g1m.npz i7b.log info_anti.py 0 43 1000 i7b r2_ref.pt 1 vec a64:nd=3,sg=1,rho=1 a64:nd=8,sg=1,rho=1 a64:nd=3,sg=.3,rho=1 a64:nd=8,sg=1,rho=.3 a64:nd=3,sg=1,rho=.3 a64:nd=3,sg=.3,rho=.3 a16:nd=3,sg=1,rho=1
+FT=24 TT=12 SRC=../lafan_g1_20261227/g1m.npz i7c.log info_fix.py 0 43 1000 i7c r2_ref.pt 1 vec J1 J2 J4 J8 R4 off s64:nd=3,sg=1,rho=1 s64:nd=8,sg=1,rho=1 s64:nd=3,sg=.3,rho=1
+FT=24 TT=12 SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 M0=2 U0F=e1_zero_0_.03.pt U0K=K2 SEED=100 e5_w20_100.log edit7.py 0 60 1500 e5_w_100 r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=.003,rf=4
+FT=24 TT=12 SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 M0=2 U0F=e1_zero_0_.03.pt U0K=K2 SEED=201 e5_w20_201.log edit7.py 0 60 1500 e5_w_201 r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=.003,rf=4
+FT=24 TT=12 SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 M0=2 U0F=e1_zero_0_.03.pt U0K=K2 SEED=202 e5_w20_202.log edit7.py 0 60 1500 e5_w_202 r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=.003,rf=4

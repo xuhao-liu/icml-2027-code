@@ -1,0 +1,3 @@
+#!/bin/sh
+export PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True
+exec /data/private/user8/opensource/icml_exec_rate/py "$@"

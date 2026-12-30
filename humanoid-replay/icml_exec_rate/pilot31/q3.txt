@@ -1,0 +1,288 @@
+NRUN=4 t10h.log tr2.py r2h_c1.pt 80000 /dev/shm/xr31/bh4
+TRK=h AB=2 RP=8 z1h.log core5.py 0 40 1000 z1h r2h_c1.pt "8 3 4" mb=1,irl=1,wg=3,lam=.003/.03/.3,cj=1,upd=3,r=.5,chk=8 mb=1,irl=1,wg=3,lam=.003/.03/.3,cj=1,upd=3,r=.5,chk=8,cj=.3
+TRK=h AB=2 RP=8 z1h.log2 core5.py 0 40 1000 z1h_b2 r2h_b2.pt "8 3 4" mb=1,irl=1,wg=3,lam=.003/.03/.3,cj=1,upd=3,r=.5,chk=8 mb=1,irl=1,wg=3,lam=.003/.03/.3,cj=1,upd=3,r=.5,chk=8,cj=.3
+TRK=h AB=2 RP=8 c3h.log wcem.py 0 20 1000 c3h r2h_b2.pt "16 40" el=m,s=.8,nd=40 el=m,s=.4,nd=70 el=m,s=.4,nd=10 el=m,s=.4,nd=70,basis=0 el=m,s=.2,nd=70,basis=0 el=m,s=.2,nd=40
+TRK=h AB=2 RP=8 c4h.log wcem.py 0 20 1000 c4h r2h_b2.pt "32 20" el=m,s=.4,nd=40 el=m,s=.8,nd=40
+TRK=h AB=1 RP=8 c5h.log wcem.py 0 20 1000 c5h r2h_b2.pt "8 80" el=m,s=.4,nd=40 el=m,s=.8,nd=40
+NRUN=4 FRAC=.366 t12h.log tr2.py r2h_d1.pt 50000 /dev/shm/xr31/bh4
+TRK=h AB=2 RP=8 z3h.log core5.py 0 40 1000 z3h r2h_d1.pt "8 3 4" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=8 mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,chk=8,cj=.3
+TRK=h i3h_.log info.py 0 10 1000 i3h_ r2h_b2.pt 1 s16:nd=3,sg=.3,rho=.3 s16:nd=3,sg=.3,rho=1 s16:nd=8,sg=.3,rho=.3 s16:nd=8,sg=.3,rho=1 s16:nd=8,sg=1,rho=.3 s16:nd=8,sg=1,rho=1 s64:nd=8,sg=.3,rho=1 s64:nd=8,sg=1,rho=1 s64:nd=8,sg=.3,rho=.3
+TRK=h AB=2 RP=8 z4h.log core5.py 0 40 1000 z4h r2h_c2.pt "8 3 4" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=8 mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,chk=8,cj=.3
+TRK=h NB=4 GB=1024 FBK=1 g6h.log gen3.py /dev/shm/xr31/bhf 3 3 r2h_b2.pt
+TRK=h MB=5 RP=16 FB=.25/0 nfh.log ../pilot30/e2i2.py 0 20 1500 bsnf_0h ../pilot29/rjxh.pt icem:8,40,140,.6,0 icem:4,18,140,.6,0
+TRK=h AB=1 RP=16 b1h.log edit.py 0 40 1000 bu_h r2h_c2.pt "3 3 2" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0
+TRK=h AB=1 RP=16 b2h.log edit.py 0 40 1000 bu_h r2h_c2.pt "5 3 3" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=8
+TRK=h AB=1 RP=16 b3h.log edit.py 0 40 1000 bu_h r2h_c2.pt "16 3 6" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=8 none
+TRK=h AB=1 RP=16 SNAP=1,2,4,8,16 b4h.log wcem2.py 0 40 1000 bu_h r2h_c2.pt "16 40" el=m,s=.4,nd=40
+TRK=h AB=1 RP=8 a1h.log edit.py 0 40 1000 abh r2ch_1000_0.3.pt "3 3 2" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0,cxy=1
+TRK=h AB=1 RP=8 a2h.log edit.py 0 40 1000 abch r2ch_1000_0.3.pt "8 3 4" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=8
+TRK=h AB=3 RP=8 a3h.log edit.py 0 40 1000 abh r2h_c2.pt "3 3 2" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0,upd=0 mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0,irl=0 mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0,wl=0
+TRK=h AB=1 RP=8 NOFB=1 a4h.log edit.py 0 40 1000 abnh r2h_c2.pt "3 3 2" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0
+TRK=h AB=1 RP=8 M0=1 a5h.log edit.py 0 40 1000 abh r2h_c2.pt "1 3 1" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0
+TRK=h AB=1 RP=8 M0=1 a6h.log edit.py 0 40 1000 abh r2h_c2.pt "2 3 1" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0
+TRK=h NRUN=4 FRAC=.03 NHID=1024 RANK=256 DROP=.3 n1h.log tr2.py r2h_n30k.pt 10000 /dev/shm/xr31/bh4
+TRK=h NRUN=4 FRAC=.1 NHID=2048 RANK=512 DROP=.2 n2h.log tr2.py r2h_n100k.pt 20000 /dev/shm/xr31/bh4
+TRK=h NRUN=4 FRAC=.3 NHID=2048 RANK=768 n3h.log tr2.py r2h_n300k.pt 40000 /dev/shm/xr31/bh4
+TRK=h AB=1 RP=8 o1h.log edit.py 0 40 1000 of1h r2h_n30k.pt "3 3 2" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0
+TRK=h AB=1 RP=8 o2h.log edit.py 0 40 1000 of2h r2h_n100k.pt "3 3 2" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0
+TRK=h AB=1 RP=8 o3h.log edit.py 0 40 1000 of3h r2h_n300k.pt "3 3 2" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0
+TRK=h i4h_.log info.py 0 10 1000 i4h_ r2h_c2.pt 1 vec J1 J2 J4 J8 R4 off s64:nd=3,sg=1,rho=1 s64:nd=3,sg=1,rho=3 s64:nd=8,sg=1,rho=1 s64:nd=8,sg=1,rho=3 s64:nd=8,sg=2,rho=1 s64:nd=20,sg=1,rho=1 S64:nd=8,sg=1,rho=.3
+TRK=h PLANT=load=4,fric=.7,kp=.85,kd=1.2,lat=1 AB=3 RP=8 M0=2 u1h.log edit.py 0 40 1000 u1h r2h_c2.pt "7 1 2" mb=1,irl=1,wg=3,lam=.03,upd=3,cj=1,chk=0,r=.5 mb=1,irl=1,wg=3,lam=.03,upd=3,cj=1,chk=0,r=.3 mb=1,irl=1,wg=3,lam=.03,upd=3,cj=1,chk=0,r=.5,cj=3
+CPU=8 ct1.log cputest.py 6 1 500
+CPU=16 ct2.log cputest.py 6 1 500
+ct3.log cputest.py 6 1 500
+TRK=h CPU=8 ct1h.log cputest.py 6 1 500
+TRK=h ct3h.log cputest.py 6 1 500
+TRK=h PLANT=load=4,fric=.7,kp=.85,kd=1.2,lat=1 AB=3 RP=8 M0=1 u2h.log edit.py 0 40 1000 u1h r2h_c2.pt "7 1 1" mb=1,irl=1,wg=3,lam=.03,upd=3,cj=1,chk=0,r=.5 mb=1,irl=1,wg=3,lam=.03,upd=3,cj=1,chk=0,r=.3 mb=1,irl=1,wg=3,lam=.03,upd=3,cj=1,chk=0,r=.5,upd=1
+TRK=h AB=1 RP=16 l1h.log edit.py 0 20 1500 l1_h r2h_c2.pt "8 3 4" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=8
+TRK=h PLANT=load=4,fric=.7,kp=.85,kd=1.2,lat=1 AB=4 RP=8 M0=1 v1h.log edit.py 0 40 1000 u1h r2h_c2.pt "7 1 1" mb=1,irl=1,wg=3,upd=3,cj=1,chk=0,lam=.3,r=.5 mb=1,irl=1,wg=3,upd=3,cj=1,chk=0,lam=.1,r=.2 mb=1,irl=1,wg=3,upd=3,cj=1,chk=0,lam=.1,wg=1,r=.3 mb=1,irl=1,wg=3,upd=3,cj=1,chk=0,lam=.1,wl=3,r=.3
+TRK=h AB=1 RP=16 l2h.log edit.py 0 20 1500 l1_h r2h_c2.pt "3 3 2" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0
+TRK=h PLANT=load=4,fric=.7,kp=.85,kd=1.2,lat=1 AB=1 RP=8 M0=4 u3h.log edit.py 0 40 1000 u1h r2h_c2.pt "3 1 4" mb=1,irl=1,wg=3,lam=.03,upd=3,cj=1,chk=0,r=.5 none
+TRK=h NRUN=4 NHID=2048 RANK=768 DROP=.2 f1h.log tr2.py r2h_fb.pt 25000 /dev/shm/xr31/bhf
+TRK=h NRUN=4 NHID=2048 RANK=768 DROP=.2 FRAC=.745 f2h.log tr2.py r2h_nf.pt 25000 /dev/shm/xr31/bhc
+TRK=h AB=1 RP=8 f3h.log edit.py 0 40 1000 fb_h r2h_fb.pt "3 3 2" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0
+TRK=h AB=1 RP=8 f4h.log edit.py 0 40 1000 nf_h r2h_nf.pt "3 3 2" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0
+NRUN=4 FRAC=.03 NHID=1024 RANK=256 DROP=.3 n1.log tr2.py r2_n30k.pt 10000 /dev/shm/xr31/bm4
+NRUN=4 FRAC=.1 NHID=2048 RANK=512 DROP=.2 n2.log tr2.py r2_n100k.pt 20000 /dev/shm/xr31/bm4
+NRUN=4 FRAC=.3 NHID=2048 RANK=768 n3.log tr2.py r2_n300k.pt 40000 /dev/shm/xr31/bm4
+AB=1 RP=8 o1.log edit.py 0 40 1000 of1 r2_n30k.pt "3 3 2" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0
+th.log theory.py 0 8 1500 r2_c2.pt .003,.03,.3
+TRK=h thh.log theory.py 0 8 1500 r2h_c2.pt .003,.03,.3
+th.log theory.py 0 6 1500 r2_c2.pt .003,.03,.3
+AB=1 RP=8 o2.log edit.py 0 40 1000 of2 r2_n100k.pt "3 3 2" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0
+TRK=h SRC=../lafan_g1_20261227/lafB.npz RP=16 AB=1 bl_L1_h.log edit.py 96 16 1500 bl_L_h r2h_c2.pt "3 3 2" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0 none
+TRK=h SRC=../lafan_g1_20261227/lafB.npz RP=16 AB=1 SAVE=1 bl_L2_h.log edit.py 96 16 1500 bl_L_h r2h_c2.pt "8 3 4" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=8
+TRK=h SRC=../lafan_g1_20261227/lafB.npz RP=16 AB=1 M0=1 bl_L3_h.log edit.py 96 16 1500 bl_L_h r2h_c2.pt "2 3 1" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0
+TRK=h SRC=../lafan_g1_20261227/lafB.npz RP=16 AB=1 bl_L4_h.log edit.py 96 16 1500 bl_Lcm_h r2ch_1000_0.3.pt "3 3 2" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0
+TRK=h SRC=../lafan_g1_20261227/lafB.npz RP=16 AB=1 bl_L5_h.log edit.py 96 16 1500 bl_Lcm_h r2ch_1000_0.3.pt "8 3 4" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=8
+TRK=h SRC=../lafan_g1_20261227/lafB.npz RP=16 AB=1 SNAP=1,2,4,8,16 bl_L6_h.log wcem2.py 96 16 1500 bl_L_h r2h_c2.pt "16 40" el=m,s=.4,nd=40
+TRK=h SRC=../lafan_g1_20261227/lafB.npz RP=16 MB=5 FB=.25/0 bl_L7_h.log ../pilot30/e2i2.py 96 16 1500 bl_Lws_h ../pilot29/rjxh.pt ref@icem:8,40,140,.6,0 ref@icem:4,18,140,.6,0 ref@seq:4,80,40,20
+TRK=h SRC=../lafan_g1_20261227/lafB.npz RP=16 AB=1 bl_L8_h.log ilc.py 96 16 1500 bl_Lilc_h 19 1 kj=.3,kr=.3,kh=.3
+TRK=h SRC=../lafan_g1_20261227/lafB.npz RP=16 AB=1 SEED=201 bl_Ls201_h.log edit.py 96 16 1500 bl_Ls201_h r2h_c2.pt "3 3 2" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0
+TRK=h SRC=../lafan_g1_20261227/lafB.npz RP=16 AB=1 SEED=202 bl_Ls202_h.log edit.py 96 16 1500 bl_Ls202_h r2h_c2.pt "3 3 2" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0
+TRK=h SRC=../lafan_g1_20261227/g1m.npz RP=16 AB=1 bl_G1_h.log edit.py 0 43 1000 bl_G_h r2h_c2.pt "3 3 2" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0 none
+TRK=h SRC=../lafan_g1_20261227/g1m.npz RP=16 AB=1 SAVE=1 bl_G2_h.log edit.py 0 43 1000 bl_G_h r2h_c2.pt "8 3 4" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=8
+TRK=h SRC=../lafan_g1_20261227/g1m.npz RP=16 AB=1 M0=1 bl_G3_h.log edit.py 0 43 1000 bl_G_h r2h_c2.pt "2 3 1" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0
+TRK=h SRC=../lafan_g1_20261227/g1m.npz RP=16 AB=1 bl_G4_h.log edit.py 0 43 1000 bl_Gcm_h r2ch_1000_0.3.pt "3 3 2" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0
+TRK=h SRC=../lafan_g1_20261227/g1m.npz RP=16 AB=1 bl_G5_h.log edit.py 0 43 1000 bl_Gcm_h r2ch_1000_0.3.pt "8 3 4" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=8
+TRK=h SRC=../lafan_g1_20261227/g1m.npz RP=16 AB=1 SNAP=1,2,4,8,16 bl_G6_h.log wcem2.py 0 43 1000 bl_G_h r2h_c2.pt "16 40" el=m,s=.4,nd=40
+TRK=h SRC=../lafan_g1_20261227/g1m.npz RP=16 MB=5 FB=.25/0 bl_G7_h.log ../pilot30/e2i2.py 0 43 1000 bl_Gws_h ../pilot29/rjxh.pt ref@icem:8,40,140,.6,0 ref@icem:4,18,140,.6,0 ref@seq:4,80,40,20
+TRK=h SRC=../lafan_g1_20261227/g1m.npz RP=16 AB=1 bl_G8_h.log ilc.py 0 43 1000 bl_Gilc_h 19 1 kj=.3,kr=.3,kh=.3
+TRK=h SRC=../lafan_g1_20261227/g1m.npz RP=16 AB=1 SEED=201 bl_Gs201_h.log edit.py 0 43 1000 bl_Gs201_h r2h_c2.pt "3 3 2" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0
+TRK=h SRC=../lafan_g1_20261227/g1m.npz RP=16 AB=1 SEED=202 bl_Gs202_h.log edit.py 0 43 1000 bl_Gs202_h r2h_c2.pt "3 3 2" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0
+TRK=h SRC=../lafan_g1_20261227/g1m.npz bl_i_h.log info.py 0 43 1000 bl_i_h r2h_c2.pt 1 vec J1 J2 J4 J8 R4 off s64:nd=3,sg=1,rho=1 s64:nd=8,sg=1,rho=1 s16:nd=3,sg=1,rho=1 S64:nd=8,sg=1,rho=.3
+TRK=h SRC=../lafan_g1_20261227/g1m.npz PLANT=load=4,fric=.7,kp=.85,kd=1.2,lat=1 RP=16 AB=1 M0=1 bl_P0a_h.log edit.py 0 43 1000 bl_P0_h r2h_c2.pt "7 1 1" mb=1,irl=1,wg=3,lam=.03,upd=3,cj=1,chk=0,r=.3 none
+TRK=h SRC=../lafan_g1_20261227/g1m.npz PLANT=load=4,fric=.7,kp=.85,kd=1.2,lat=1 RP=16 AB=1 bl_P0b_h.log jud.py 0 43 1000 bl_P0tr_h bl_G_h_0.pt
+TRK=h SRC=../lafan_g1_20261227/g1m.npz PLANT=load=4,fric=.7,kp=.85,kd=1.2,lat=1 RP=16 AB=1 bl_P0c_h.log ilc.py 0 43 1000 bl_P0ilc_h 7 1 kj=.1,kr=.1,kh=.3
+TRK=h SRC=../lafan_g1_20261227/g1m.npz PLANT=load=4,fric=.7,kp=.85,kd=1.2,lat=1 RP=16 AB=1 bl_P0d_h.log wcem2.py 0 43 1000 bl_P0cem_h r2h_c2.pt "2 4" el=m,s=.4,nd=40
+TRK=h SRC=../lafan_g1_20261227/g1m.npz bl_i_h.log info_fix.py 0 43 1000 bl_i_h r2h_c2.pt 1 vec J1 J2 J4 J8 R4 off s64:nd=3,sg=1,rho=1 s64:nd=8,sg=1,rho=1 s16:nd=3,sg=1,rho=1 S64:nd=8,sg=1,rho=.3
+TRK=h SRC=../lafan_g1_20261227/g1m.npz PLANT=load=0.0,fric=0.77,kp=0.83,kd=1.05,arm=1.06,com=0.012,lat=2 RP=16 AB=1 M0=1 bl_P1a_h.log edit.py 0 43 1000 bl_P1_h r2h_c2.pt "7 1 1" mb=1,irl=1,wg=3,lam=.03,upd=3,cj=1,chk=0,r=.3 none
+TRK=h SRC=../lafan_g1_20261227/g1m.npz PLANT=load=0.0,fric=0.77,kp=0.83,kd=1.05,arm=1.06,com=0.012,lat=2 RP=16 AB=1 bl_P1b_h.log jud.py 0 43 1000 bl_P1tr_h bl_G_h_0.pt
+TRK=h SRC=../lafan_g1_20261227/g1m.npz PLANT=load=0.0,fric=0.77,kp=0.83,kd=1.05,arm=1.06,com=0.012,lat=2 RP=16 AB=1 bl_P1c_h.log ilc.py 0 43 1000 bl_P1ilc_h 7 1 kj=.1,kr=.1,kh=.3
+TRK=h SRC=../lafan_g1_20261227/g1m.npz PLANT=load=0.0,fric=0.77,kp=0.83,kd=1.05,arm=1.06,com=0.012,lat=2 RP=16 AB=1 bl_P1d_h.log wcem2.py 0 43 1000 bl_P1cem_h r2h_c2.pt "2 4" el=m,s=.4,nd=40
+TRK=h SRC=../lafan_g1_20261227/g1m.npz PLANT=load=3.7,fric=0.89,kp=0.84,kd=0.80,arm=1.01,com=0.024,lat=1 RP=16 AB=1 M0=1 bl_P2a_h.log edit.py 0 43 1000 bl_P2_h r2h_c2.pt "7 1 1" mb=1,irl=1,wg=3,lam=.03,upd=3,cj=1,chk=0,r=.3 none
+TRK=h SRC=../lafan_g1_20261227/g1m.npz PLANT=load=3.7,fric=0.89,kp=0.84,kd=0.80,arm=1.01,com=0.024,lat=1 RP=16 AB=1 bl_P2b_h.log jud.py 0 43 1000 bl_P2tr_h bl_G_h_0.pt
+TRK=h SRC=../lafan_g1_20261227/g1m.npz PLANT=load=3.7,fric=0.89,kp=0.84,kd=0.80,arm=1.01,com=0.024,lat=1 RP=16 AB=1 bl_P2c_h.log ilc.py 0 43 1000 bl_P2ilc_h 7 1 kj=.1,kr=.1,kh=.3
+TRK=h SRC=../lafan_g1_20261227/g1m.npz PLANT=load=3.7,fric=0.89,kp=0.84,kd=0.80,arm=1.01,com=0.024,lat=1 RP=16 AB=1 bl_P2d_h.log wcem2.py 0 43 1000 bl_P2cem_h r2h_c2.pt "2 4" el=m,s=.4,nd=40
+TRK=h SRC=../lafan_g1_20261227/g1m.npz PLANT=load=0.2,fric=1.17,kp=1.10,kd=1.16,arm=0.85,com=0.005,lat=3 RP=16 AB=1 M0=1 bl_P3a_h.log edit.py 0 43 1000 bl_P3_h r2h_c2.pt "7 1 1" mb=1,irl=1,wg=3,lam=.03,upd=3,cj=1,chk=0,r=.3 none
+TRK=h SRC=../lafan_g1_20261227/g1m.npz PLANT=load=0.2,fric=1.17,kp=1.10,kd=1.16,arm=0.85,com=0.005,lat=3 RP=16 AB=1 bl_P3b_h.log jud.py 0 43 1000 bl_P3tr_h bl_G_h_0.pt
+TRK=h SRC=../lafan_g1_20261227/g1m.npz PLANT=load=0.2,fric=1.17,kp=1.10,kd=1.16,arm=0.85,com=0.005,lat=3 RP=16 AB=1 bl_P3c_h.log ilc.py 0 43 1000 bl_P3ilc_h 7 1 kj=.1,kr=.1,kh=.3
+TRK=h SRC=../lafan_g1_20261227/g1m.npz PLANT=load=0.2,fric=1.17,kp=1.10,kd=1.16,arm=0.85,com=0.005,lat=3 RP=16 AB=1 bl_P3d_h.log wcem2.py 0 43 1000 bl_P3cem_h r2h_c2.pt "2 4" el=m,s=.4,nd=40
+TRK=h SRC=../lafan_g1_20261227/lafB.npz RP=16 AB=1 bl_O1_h.log edit.py 0 40 1500 bl_O_h r2h_c2.pt "3 3 2" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0 none
+TRK=h SRC=../lafan_g1_20261227/lafB.npz RP=16 AB=1 bl_O2_h.log edit.py 0 40 1500 bl_O_h r2h_c2.pt "8 3 4" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=8
+TRK=h SRC=../lafan_g1_20261227/g1m.npz RP=16 AB=1 NOFB=1 bl_A1_h.log edit.py 0 43 1000 bl_Anofb_h r2h_c2.pt "3 3 2" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0
+TRK=h SRC=../lafan_g1_20261227/g1m.npz RP=16 AB=3 bl_A2_h.log edit.py 0 43 1000 bl_Avar_h r2h_c2.pt "3 3 2" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0,upd=0 mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0,irl=0 mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0,wl=0
+TRK=h SRC=../lafan_g1_20261227/g1m.npz RP=16 AB=1 bl_Afb_h.log edit.py 0 43 1000 bl_Afb_h r2h_fb.pt "3 3 2" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0
+TRK=h SRC=../lafan_g1_20261227/g1m.npz RP=16 AB=1 bl_Anf_h.log edit.py 0 43 1000 bl_Anf_h r2h_nf.pt "3 3 2" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0
+TRK=h SRC=../lafan_g1_20261227/g1m.npz RP=16 AB=1 bl_An30k_h.log edit.py 0 43 1000 bl_An30k_h r2h_n30k.pt "3 3 2" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0
+TRK=h SRC=../lafan_g1_20261227/g1m.npz RP=16 AB=1 bl_An100k_h.log edit.py 0 43 1000 bl_An100k_h r2h_n100k.pt "3 3 2" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0
+TRK=h SRC=../lafan_g1_20261227/g1m.npz RP=16 AB=1 bl_An300k_h.log edit.py 0 43 1000 bl_An300k_h r2h_n300k.pt "3 3 2" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0
+TRK=h SRC=../lafan_g1_20261227/g1m.npz RP=16 AB=1 SNAP=32,64 bl_C64_h.log wcem2.py 0 43 1000 bl_C64_h r2h_c2.pt "64 40" el=m,s=.4,nd=40
+#AB=1 RP=8 o3.log edit.py 0 40 1000 of3 r2_n300k.pt "3 3 2" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0
+#i4_.log info.py 0 10 1000 i4_ r2_c2.pt 1 vec J1 J2 J4 J8 R4 off s64:nd=3,sg=.3,rho=.3 s64:nd=3,sg=.3,rho=1 s64:nd=8,sg=.3,rho=1 s64:nd=8,sg=1,rho=1 s64:nd=3,sg=1,rho=1 s64:nd=8,sg=1,rho=.3 S64:nd=8,sg=1,rho=.3
+#TRK=h MB=5 RP=16 FB=.25/0 w1h.log ../pilot30/e2i2.py 0 40 1000 ws_h ../pilot29/rjxh.pt ref@icem:8,40,140,.6,0 ref@icem:4,18,140,.6,0 ref@seq:4,80,40,20
+#TRK=h AB=1 RP=16 SNAP=16,32,64 b5h.log wcem2.py 0 40 1000 bu5_h r2h_c2.pt "64 40" el=m,s=.4,nd=40
+#TRK=h CPU=8 AB=1 RP=2 tm1h.log edit.py 0 1 1500 tm1h r2h_c2.pt "3 3 2" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0 mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0,upd=3.0
+TRK=h AB=1 RP=2 tm2h.log edit.py 0 1 1500 tm2h r2h_c2.pt "3 3 2" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0 mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0,upd=3.0
+TRK=h SRC=../lafan_g1_20261227/g1m.npz RP=16 AB=1 bl_Awg_h.log edit.py 0 43 1000 bl_Awg_h r2h_c2.pt "8 3 4" mb=1,irl=1,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=8,wg=1 mb=1,irl=1,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=8,wg=.3
+TRK=h SRC=../lafan_g1_20261227/g1m.npz RP=16 MB=5 FB=.25/0 bl_Gbig_h.log ../pilot30/e2i2.py 0 43 1000 bl_Gbig_h ../pilot29/rjxh.pt ref@seq:8,160,40,20 ref@icem:16,80,140,.6,0 ref@seq:2,40,40,20
+#TRK=h CPU=8 M0=1 AB=1 RP=2 tm3h.log edit.py 0 1 1500 tm3h r2h_c2.pt "2 3 1" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0 mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0,upd=3.0
+#TRK=h CPU=12 AB=1 RP=2 tm4h.log edit.py 0 1 1500 tm4h r2h_c2.pt "8 3 4" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=8 mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=8,upd=3.0
+TRK=h MB=1 RP=2 FB=.25/0 tm5h.log ../pilot30/e2i2.py 0 1 1500 tm5h ../pilot29/rjxh.pt icem:4,18,140,.6,0 icem:8,40,140,.6,0 ref@icem:8,40,140,.6,0 ref@seq:4,80,40,20
+TRK=h SRC=../lafan_g1_20261227/g1m.npz RP=16 MB=5 FB=.25/0 bl_Graw_h.log ../pilot30/e2i2.py 0 43 1000 bl_Graw_h ../pilot29/rjxh.pt icem:4,18,140,.6,0 icem:8,40,140,.6,0
+TRK=h AB=1 RP=2 SNAP=16 tm6h.log wcem2.py 0 1 1500 tm6h r2h_c2.pt "16 40" el=m,s=.4,nd=40
+TRK=h thh.log theory.py 0 6 1500 r2h_c2.pt .003,.03,.3
+TRK=h SRC=../lafan_g1_20261227/g1m.npz CPU=32 RP=16 bl_cj_h.log jud.py 0 43 1000 bl_Gcpu_h bl_G_h_0.pt
+SRC=../lafan_g1_20261227/g1m.npz RP=16 MB=5 FB=.8/.3 bl_Graw.log ../pilot30/e2i2.py 0 43 1000 bl_Graw ../pilot29/rjx.pt icem:4,18,140,.6,0 icem:8,40,140,.6,0
+MB=1 RP=2 FB=.8/.3 tm5.log ../pilot30/e2i2.py 0 1 1500 tm5 ../pilot29/rjx.pt icem:4,18,140,.6,0 icem:8,40,140,.6,0 ref@icem:8,40,140,.6,0 ref@seq:4,80,40,20
+#AB=1 RP=2 SNAP=16 tm6.log wcem2.py 0 1 1500 tm6 r2_c2.pt "16 40" el=w,s=.4,nd=40
+#SRC=../lafan_g1_20261227/g1m.npz CPU=32 RP=16 bl_cj.log jud.py 0 43 1000 bl_Gcpu bl_G_0.pt
+RP=16 AB=1 M0=2 dv1.log edit.py 0 40 1000 dv1 r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,upd=3,cj=1,chk=0,r=.5,lam=.003 mb=1,irl=1,wg=3,upd=3,cj=1,chk=0,r=.5,lam=.001 mb=1,irl=1,wg=3,upd=3,cj=1,chk=0,r=.5,lam=.01 mb=1,irl=1,wg=3,upd=3,cj=1,chk=0,r=1,lam=.003
+RP=16 AB=1 dv0.log edit.py 0 40 1000 dv0 r2_c2.pt "3 3 2" mb=1,irl=1,wg=3,upd=3,cj=1,chk=0,r=.5,lam=.003/.03/.3
+RP=16 AB=1 M0=1 dv2.log edit.py 0 40 1000 dv2 r2_c2.pt "19 1 1" mb=1,irl=1,wg=3,upd=3,cj=1,chk=0,r=.5,lam=.003
+RP=16 AB=1 M0=2 dw2.log edit2.py 0 40 1000 dw2 r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,upd=3,cj=1,chk=0,lam=.01,r=1 mb=1,irl=1,wg=3,upd=3,cj=1,chk=0,lam=.01,dn=.5,r=1 mb=1,irl=1,wg=3,upd=3,cj=1,chk=0,lam=.003,r=2 mb=1,irl=1,wg=3,upd=3,cj=1,chk=4,nb=1,lam=.01,r=1
+RP=16 AB=1 M0=1 dw3.log edit2.py 0 40 1000 dw3 r2_c2.pt "19 1 1" mb=1,irl=1,wg=3,upd=3,cj=1,chk=0,lam=.01,r=1
+RP=16 AB=1 M0=1 dv5.log edit.py 0 40 1000 dv5 r2_c2.pt "2 3 1" mb=1,irl=1,wg=3,upd=3,cj=1,chk=0,r=.5,lam=.003/.03/.3
+LAST=1 RP=16 AB=1 M0=2 fa1.log edit3.py 0 40 1000 fa1 r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,upd=3,cj=1,chk=0,lam=.01,r=1,fz=3 mb=1,irl=1,wg=3,upd=3,cj=1,chk=0,lam=.01,r=1,fz=3,tl=1.1
+LAST=1 RP=16 AB=1 M0=1 fa2.log edit3.py 0 40 1000 fa2 r2_c2.pt "19 1 1" mb=1,irl=1,wg=3,upd=3,cj=1,chk=0,lam=.01,r=1,fz=3,tl=1.1
+RP=16 AB=1 M0=2 fa3.log edit3.py 0 40 1000 fa3 r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,upd=3,cj=1,chk=0,lam=.003,r=.5,fz=3 mb=1,irl=1,wg=3,upd=3,cj=1,chk=0,lam=.01,r=.5,fz=3 mb=1,irl=1,wg=3,upd=3,cj=1,chk=4,nb=1,lam=.01,r=.5 mb=1,irl=1,wg=3,upd=3,cj=1,chk=4,nb=1,lam=.01,r=1,fz=3
+SRC=../lafan_g1_20261227/g1m.npz RP=16 AB=1 M0=2 dg1.log edit3.py 0 43 1000 dg1 r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,upd=3,cj=1,r=.5,chk=0,lam=.01,fz=3 mb=1,irl=1,wg=3,upd=3,cj=1,r=.5,chk=0,lam=.003,fz=3 mb=1,irl=1,wg=3,upd=3,cj=1,r=.5,chk=0,lam=.01 mb=1,irl=1,wg=3,upd=3,cj=1,r=.5,chk=4,nb=1,lam=.01,fz=3
+SRC=../lafan_g1_20261227/g1m.npz RP=16 AB=1 M0=4 dg3.log edit3.py 0 43 1000 dg3 r2_c2.pt "24 1 4" mb=1,irl=1,wg=3,upd=3,cj=1,r=.5,chk=0,lam=.01,fz=3 mb=1,irl=1,wg=3,upd=3,cj=1,r=.5,chk=0,lam=.01
+SRC=../lafan_g1_20261227/g1m.npz RP=16 AB=1 M0=2 dg6.log edit3.py 0 43 1000 dg6 r2cm_1000_0.3.pt "9 1 2" mb=1,irl=1,wg=3,cj=1,r=.5,chk=0,fz=3,upd=3,lam=.003 mb=1,irl=1,wg=3,cj=1,r=.5,chk=0,upd=3,lam=.003 mb=1,irl=1,wg=3,cj=1,r=.5,chk=0,fz=3,upd=1,lam=.003
+LAST=1 SRC=../lafan_g1_20261227/g1m.npz RP=16 AB=1 M0=2 dg7.log edit3.py 0 43 1000 dg7 r2_c2.pt "24 1 2" mb=1,irl=1,wg=3,cj=1,r=.5,chk=0,fz=3,upd=3,lam=.003,up=1 mb=1,irl=1,wg=3,cj=1,r=.5,chk=0,fz=3,upd=3,lam=.003,rej=0,up=1 mb=1,irl=1,wg=3,cj=1,r=.5,chk=0,fz=3,upd=3,lam=.003,up=2,dn=.5 mb=1,irl=1,wg=3,cj=1,r=.5,chk=0,fz=3,upd=3,lam=.003,tl=1.05,up=1.5,dn=.7
+SRC=../lafan_g1_20261227/g1m.npz RP=16 AB=1 M0=2 dg8.log edit3.py 0 43 1000 dg8 r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,cj=1,r=.5,chk=0,fz=3,upd=3,lam=.003,up=1 mb=1,irl=1,wg=3,cj=1,r=.5,chk=0,fz=0,upd=3,lam=.003,up=1 mb=1,irl=1,wg=3,cj=1,r=.5,chk=0,fz=3,upd=3,lam=.001,up=1 mb=1,irl=1,wg=3,cj=1,r=.5,chk=0,fz=3,upd=1,lam=.003,up=1
+SRC=../lafan_g1_20261227/g1m.npz RP=16 AB=1 M0=2 dg11.log edit3.py 0 43 1000 dg11 r2_c2.pt "24 1 2" mb=1,irl=1,wg=3,cj=1,r=.5,chk=0,fz=3,upd=3,lam=.003,up=1,oz=.02 mb=1,irl=1,wg=3,cj=1,r=.5,chk=0,fz=0,upd=3,lam=.003,up=1 mb=1,irl=1,wg=3,cj=1,r=.5,chk=0,fz=3,upd=3,lam=.01,up=1,oz=.02 mb=1,irl=1,wg=3,cj=1,r=.5,chk=0,fz=0,upd=3,lam=.01,up=1
+SRC=../lafan_g1_20261227/g1m.npz RP=16 AB=1 M0=2 dg13.log edit3.py 0 43 1000 dg13 r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,chk=0,upd=3,up=1,r=.5,lam=.003,cj=.3 mb=1,irl=1,wg=3,chk=0,upd=3,up=1,r=.5,lam=.003,cj=.3,crot=.3 mb=1,irl=1,wg=3,chk=0,upd=3,up=1,r=.5,lam=.003,cj=.1,crot=.1 mb=1,irl=1,wg=3,chk=0,upd=3,up=1,r=.5,lam=.003,cj=.3,crot=.3,cxy=3
+SRC=../lafan_g1_20261227/g1m.npz RP=16 AB=1 M0=1 dg9.log edit3.py 0 43 1000 dg9 r2_c2.pt "6 1 1" mb=1,irl=1,wg=3,cj=1,r=.5,chk=0,fz=3,upd=3,lam=.003,up=1 mb=1,irl=1,wg=3,cj=1,r=.5,chk=0,fz=0,upd=3,lam=.003,up=1 mb=1,irl=1,wg=3,cj=1,r=.5,chk=0,fz=3,upd=3,lam=.001,up=1 mb=1,irl=1,wg=3,cj=1,r=.5,chk=0,fz=3,upd=1,lam=.003,up=1
+SRC=../lafan_g1_20261227/g1m.npz RP=16 AB=1 M0=2 dg14.log edit4.py 0 43 1000 dg14 r2_c2.pt "24 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,lam=.003,up=1,chk=0,cj=.3,uf=4
+#SRC=../lafan_g1_20261227/g1m.npz RP=16 AB=1 M0=1 dg10.log edit3.py 0 43 1000 dg10 r2_c2.pt "19 1 1" mb=1,irl=1,wg=3,cj=1,r=.5,chk=0,fz=3,upd=3,lam=.003,up=1
+#SRC=../lafan_g1_20261227/g1m.npz RP=16 AB=1 M0=1 dg2.log edit3.py 0 43 1000 dg2 r2_c2.pt "6 1 1" mb=1,irl=1,wg=3,upd=3,cj=1,r=.5,chk=0,lam=.01,fz=3 mb=1,irl=1,wg=3,upd=3,cj=1,r=.5,chk=0,lam=.003 mb=1,irl=1,wg=3,upd=3,cj=1,r=.5,chk=0,lam=.003,fz=3
+#RP=16 AB=1 M0=1 dw4.log edit2.py 0 40 1000 dw4 r2_c2.pt "6 1 1" mb=1,irl=1,wg=3,upd=3,cj=1,chk=0,r=1,lam=.003 mb=1,irl=1,wg=3,upd=3,cj=1,chk=0,r=1,lam=.01 mb=1,irl=1,wg=3,upd=3,cj=1,chk=0,r=.5,lam=.01
+#RP=16 AB=1 M0=2 dw1.log edit2.py 0 40 1000 dw1 r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,upd=3,cj=1,chk=0,lam=.01,dn=.5,r=.5 mb=1,irl=1,wg=3,upd=3,cj=1,chk=0,lam=.003,rej=0,r=1
+#RP=16 AB=1 M0=4 dw6.log edit2.py 0 40 1000 dw6 r2_c2.pt "24 1 4" mb=1,irl=1,wg=3,upd=3,cj=1,chk=0,r=1,lam=.01
+#RP=16 AB=1 dv8.log edit.py 0 40 1000 dv8 r2_c2.pt "8 3 4" mb=1,irl=1,wg=3,upd=3,cj=1,chk=0,r=.5,lam=.003/.03/.3
+#SRC=../lafan_g1_20261227/g1m.npz RP=16 AB=1 M0=2 dg5.log edit3.py 0 43 1000 dg5 r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,cj=1,r=.5,chk=0,fz=3,upd=3,lam=.001 mb=1,irl=1,wg=3,cj=1,r=.5,chk=0,fz=3,upd=1,lam=.003 mb=1,irl=1,wg=3,cj=1,r=.5,chk=0,fz=3,upd=1,lam=.001 mb=1,irl=1,wg=3,cj=1,r=.5,chk=0,fz=3,upd=10,lam=.003
+#SRC=../lafan_g1_20261227/g1m.npz RP=16 AB=1 M0=4 dg4.log edit3.py 0 43 1000 dg4 r2_c2.pt "24 1 4" mb=1,irl=1,wg=3,cj=1,r=.5,chk=0,fz=3,upd=3,lam=.003 mb=1,irl=1,wg=3,cj=1,r=.5,chk=0,fz=3,upd=3,lam=.001 mb=1,irl=1,wg=3,cj=1,r=.5,chk=0,fz=3,upd=1,lam=.003 mb=1,irl=1,wg=3,cj=1,r=.5,chk=0,fz=3,upd=1,lam=.001
+RP=16 AB=1 M0=2 dh1.log edit3.py 0 40 1000 dh1 r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,cj=1,r=.5,chk=0,upd=3,lam=.003,up=1 mb=1,irl=1,wg=3,cj=1,r=.5,chk=4,nb=2,upd=3,lam=.003,up=1 mb=1,irl=1,wg=3,cj=1,r=.5,chk=4,nb=2,upd=3,lam=.003,up=1,fz=3
+RP=16 AB=1 M0=2 dh2.log edit3.py 0 40 1000 dh2 r2_c2.pt "24 1 2" mb=1,irl=1,wg=3,cj=1,r=.5,chk=8,nb=2,upd=3,lam=.003,up=1
+#SRC=../lafan_g1_20261227/g1m.npz RP=16 AB=1 M0=2 dg12.log edit3.py 0 43 1000 dg12 r2_c2.pt "49 1 2" mb=1,irl=1,wg=3,cj=1,r=.5,chk=0,upd=3,lam=.003,up=1
+##SRC=../lafan_g1_20261227/g1m.npz PLANT=load=4,fric=.7,kp=.85,kd=1.2,lat=1 RP=16 AB=1 M0=1 dp0.log edit3.py 0 43 1000 dp0 r2_c2.pt "7 1 1" mb=1,irl=1,wg=3,cj=1,chk=0,upd=3,up=1,lam=.003,r=.5 mb=1,irl=1,wg=3,cj=1,chk=0,upd=3,up=1,lam=.01,r=.5 mb=1,irl=1,wg=3,cj=1,chk=0,upd=3,up=1,lam=.03,r=.3 mb=1,irl=1,wg=3,cj=1,chk=0,upd=3,up=1,lam=.01,r=.3
+RP=16 AB=1 M0=2 di1.log edit5.py 0 40 1000 di1 r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,lam=.003,cj=.3,up=1,ug=4,chk=8,nb=4
+RP=16 AB=1 M0=2 di2.log edit5.py 0 40 1000 di2 r2_c2.pt "24 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,lam=.003,cj=.3,up=1,ug=4,chk=8,nb=4
+#SRC=../lafan_g1_20261227/g1m.npz PLANT=load=4,fric=.7,kp=.85,kd=1.2,lat=1 RP=16 AB=1 M0=1 dp0.log edit5.py 0 43 1000 dp0 r2_c2.pt "7 1 1" mb=1,irl=1,wg=3,upd=3,up=1,ug=4,chk=0,lam=.003,r=.5,cj=.3 mb=1,irl=1,wg=3,upd=3,up=1,ug=4,chk=0,lam=.01,r=.5,cj=.3 mb=1,irl=1,wg=3,upd=3,up=1,ug=4,chk=0,lam=.03,r=.3,cj=1 mb=1,irl=1,wg=3,upd=3,up=1,ug=4,chk=0,lam=.01,r=.3,cj=1
+#SRC=../lafan_g1_20261227/g1m.npz RP=16 AB=1 M0=2 dg15.log edit5.py 0 43 1000 dg15 r2cm_1000_0.3.pt "24 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,lam=.003,cj=.3,up=1,ug=4,chk=8,nb=4
+SRC=../lafan_g1_20261227/g1m.npz PLANT=load=4,fric=.7,kp=.85,kd=1.2,lat=1 RP=16 AB=1 M0=1 dp0.log edit5.py 0 43 1000 dp0 r2_c2.pt "7 1 1" mb=1,irl=1,wg=3,upd=3,cj=1,up=1,ug=4,chk=0,lam=.003,r=.5 mb=1,irl=1,wg=3,upd=3,cj=1,up=1,ug=4,chk=0,lam=.01,r=.5 mb=1,irl=1,wg=3,upd=3,cj=1,up=1,ug=4,chk=0,lam=.03,r=.3 mb=1,irl=1,wg=3,upd=3,cj=1,up=1,ug=4,chk=0,lam=.01,r=.3
+SRC=../lafan_g1_20261227/g1m.npz RP=16 AB=1 M0=2 dj1.log edit5.py 0 43 1000 dj1 r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,lam=.003,cj=1,up=1,chk=8,nb=4
+SRC=../lafan_g1_20261227/g1m.npz RP=16 AB=1 M0=2 dj2.log edit5.py 0 43 1000 dj2 r2cm_1000_0.3.pt "24 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,lam=.003,cj=1,up=1,chk=8,nb=4
+#RP=16 AB=1 M0=2 dj3.log edit5.py 0 40 1000 dj3 r2_c2.pt "24 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,lam=.003,cj=1,up=1,chk=8,nb=4
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 M0=2 SAVE=1 b2_1.log edit5.py 0 60 1500 b2_H r2_c2.pt "24 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,lam=.003,cj=1,up=1,chk=8,nb=4 none
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 M0=2 b2_2.log edit5.py 0 60 1500 b2_H r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,lam=.003,cj=1,up=1,chk=8,nb=4
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 M0=1 b2_3.log edit5.py 0 60 1500 b2_H r2_c2.pt "6 1 1" mb=1,irl=1,wg=3,r=.5,upd=3,lam=.003,cj=1,up=1,chk=0
+SRC=../lafan_g1_20261227/htb.npz RP=16 MB=5 FB=.8/.3 b2_4.log ../pilot30/e2i2.py 0 60 1500 b2_Hws ../pilot29/rjx.pt ref@seq:4,80,40,20 ref@icem:8,40,140,.6,0 ref@icem:4,18,140,.6,0
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 SNAP=1,2,4,8,16 b2_5.log wcem2.py 0 60 1500 b2_H r2_c2.pt "16 40" el=w,s=.4,nd=40
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 b2_6.log edit.py 0 60 1500 b2_H r2_c2.pt "3 3 2" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=0
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 b2_7.log edit.py 0 60 1500 b2_H r2_c2.pt "8 3 4" mb=1,irl=1,wg=3,lam=.003/.03/.3,upd=3,r=.5,cj=1,chk=8
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 M0=2 b2_8.log edit5.py 0 60 1500 b2_Hcm r2cm_1000_0.3.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,lam=.003,cj=1,up=1,chk=8,nb=4
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 M0=2 b2_9.log edit5.py 0 60 1500 b2_Hcm r2cm_1000_0.3.pt "24 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,lam=.003,cj=1,up=1,chk=8,nb=4
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 b2_10.log ilc.py 0 60 1500 b2_Hilc 19 1 kj=.3,kr=.3,kh=.3
+SRC=../lafan_g1_20261227/htb.npz RP=16 PLANT=load=4.8,fric=0.53,kp=0.97,kd=1.17,arm=1.11,com=-0.013,lat=2 AB=1 M0=1 b2_P4a.log edit5.py 0 60 1500 b2_P4 r2_c2.pt "7 1 1" mb=1,irl=1,wg=3,upd=3,lam=.01,cj=1,up=1,chk=0,r=.5 none
+SRC=../lafan_g1_20261227/htb.npz RP=16 PLANT=load=4.8,fric=0.53,kp=0.97,kd=1.17,arm=1.11,com=-0.013,lat=2 AB=1 b2_P4b.log jud.py 0 60 1500 b2_P4tr b2_H_0.pt
+SRC=../lafan_g1_20261227/htb.npz RP=16 PLANT=load=4.8,fric=0.53,kp=0.97,kd=1.17,arm=1.11,com=-0.013,lat=2 AB=1 b2_P4c.log ilc.py 0 60 1500 b2_P4ilc 7 1 kj=.1,kr=.1,kh=.3
+SRC=../lafan_g1_20261227/htb.npz RP=16 PLANT=load=1.5,fric=0.88,kp=0.98,kd=0.84,arm=1.28,com=-0.008,lat=1 AB=1 M0=1 b2_P5a.log edit5.py 0 60 1500 b2_P5 r2_c2.pt "7 1 1" mb=1,irl=1,wg=3,upd=3,lam=.01,cj=1,up=1,chk=0,r=.5 none
+SRC=../lafan_g1_20261227/htb.npz RP=16 PLANT=load=1.5,fric=0.88,kp=0.98,kd=0.84,arm=1.28,com=-0.008,lat=1 AB=1 b2_P5b.log jud.py 0 60 1500 b2_P5tr b2_H_0.pt
+SRC=../lafan_g1_20261227/htb.npz RP=16 PLANT=load=1.5,fric=0.88,kp=0.98,kd=0.84,arm=1.28,com=-0.008,lat=1 AB=1 b2_P5c.log ilc.py 0 60 1500 b2_P5ilc 7 1 kj=.1,kr=.1,kh=.3
+SRC=../lafan_g1_20261227/htb.npz RP=16 PLANT=load=0.4,fric=0.51,kp=0.86,kd=1.13,arm=1.43,com=0.015,lat=3 AB=1 M0=1 b2_P6a.log edit5.py 0 60 1500 b2_P6 r2_c2.pt "7 1 1" mb=1,irl=1,wg=3,upd=3,lam=.01,cj=1,up=1,chk=0,r=.5 none
+SRC=../lafan_g1_20261227/htb.npz RP=16 PLANT=load=0.4,fric=0.51,kp=0.86,kd=1.13,arm=1.43,com=0.015,lat=3 AB=1 b2_P6b.log jud.py 0 60 1500 b2_P6tr b2_H_0.pt
+SRC=../lafan_g1_20261227/htb.npz RP=16 PLANT=load=0.4,fric=0.51,kp=0.86,kd=1.13,arm=1.43,com=0.015,lat=3 AB=1 b2_P6c.log ilc.py 0 60 1500 b2_P6ilc 7 1 kj=.1,kr=.1,kh=.3
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 M0=2 NOFB=1 b2_A1.log edit5.py 0 60 1500 b2_Anofb r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,lam=.003,cj=1,up=1,chk=8,nb=4
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 M0=2 b2_A2.log edit5.py 0 60 1500 b2_Avar r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,lam=.003,cj=1,up=1,chk=8,nb=4,upd=0 mb=1,irl=1,wg=3,r=.5,upd=3,lam=.003,cj=1,up=1,chk=8,nb=4,irl=0 mb=1,irl=1,wg=3,r=.5,upd=3,lam=.003,cj=1,up=1,chk=8,nb=4,wl=0 mb=1,irl=1,wg=3,r=.5,upd=3,lam=.003,cj=1,up=1,chk=8,nb=4,up=4 mb=1,irl=1,wg=3,r=.5,upd=3,lam=.003,cj=1,up=1,chk=8,nb=4,cj=.3
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 M0=2 b2_A3.log edit5.py 0 60 1500 b2_Afb r2_fb.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,lam=.003,cj=1,up=1,chk=8,nb=4
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 M0=2 b2_A4.log edit5.py 0 60 1500 b2_Anf r2_nf.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,lam=.003,cj=1,up=1,chk=8,nb=4
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 M0=2 b2_D30.log edit5.py 0 60 1500 b2_D30 r2_n30k.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,lam=.003,cj=1,up=1,chk=8,nb=4
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 M0=2 b2_D100.log edit5.py 0 60 1500 b2_D100 r2_n100k.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,lam=.003,cj=1,up=1,chk=8,nb=4
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 M0=2 b2_D300.log edit5.py 0 60 1500 b2_D300 r2_n300k.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,lam=.003,cj=1,up=1,chk=8,nb=4
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 M0=2 SEED=201 b2_s201.log edit5.py 0 60 1500 b2_Hs201 r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,lam=.003,cj=1,up=1,chk=8,nb=4
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 M0=2 SEED=202 b2_s202.log edit5.py 0 60 1500 b2_Hs202 r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,lam=.003,cj=1,up=1,chk=8,nb=4
+SRC=../lafan_g1_20261227/htb.npz RP=16 CPU=32 b2_cj.log jud.py 0 60 1500 b2_Hcpu b2_H_0.pt
+SRC=../lafan_g1_20261227/htb.npz b2_tr.log trace.py 0 60 1500 b2_H_0.pt b2_trace.txt
+SRC=../lafan_g1_20261227/lafB.npz RP=16 AB=1 M0=2 b2_O1.log edit5.py 0 40 1500 b2_O r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,lam=.003,cj=1,up=1,chk=8,nb=4
+SRC=../lafan_g1_20261227/lafB.npz RP=16 AB=1 M0=2 b2_O2.log edit5.py 0 40 1500 b2_O r2_c2.pt "24 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,lam=.003,cj=1,up=1,chk=8,nb=4
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 M0=2 b2_X1.log edit5.py 0 60 1500 b2_X r2_c2.pt "49 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,lam=.003,cj=1,up=1,chk=8,nb=4
+TT=250 thT250.log theory2.py 0 6 1500 r2_c2.pt .003,.03
+TT=500 thT500.log theory2.py 0 6 1500 r2_c2.pt .003,.03
+TT=1000 thT1000.log theory2.py 0 6 1500 r2_c2.pt .003,.03
+TT=1500 thT1500.log theory2.py 0 6 1500 r2_c2.pt .003,.03
+SRC=../lafan_g1_20261227/lafB.npz RP=16 AB=1 M0=2 d6_O50.log edit6.py 0 40 1500 d6_O r2_c2.pt "24 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,cj=1,chk=8,nb=4,lam=.003,up=4,dn=.25,mn=1,rf=8,kp=.5 mb=1,irl=1,wg=3,r=.5,upd=3,cj=1,chk=8,nb=4,lam=.003,up=1,rf=8,kp=.5 mb=1,irl=1,wg=3,r=.5,upd=3,cj=1,chk=8,nb=4,lam=.003,up=4,dn=.25,mn=1 mb=1,irl=1,wg=3,r=.5,upd=3,cj=1,chk=8,nb=4,lam=.003,up=4
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 M0=2 d7_T20.log edit6.py 0 60 1500 d7_T r2_c2.pt "9 1 2" mb=1,wg=3,r=.5,upd=3,lam=.003,chk=0,up=4,dn=.25,mn=1,rf=8,kp=.5,irl=1,cf=2 mb=1,wg=3,r=.5,upd=3,lam=.003,chk=0,up=4,dn=.25,mn=1,rf=8,kp=.5,irl=0,wl=0,cf=2 mb=1,wg=3,r=.5,upd=3,lam=.003,chk=0,up=4,dn=.25,mn=1,rf=8,kp=.5,irl=1,wl=0,cf=2 mb=1,irl=1,wg=3,r=.5,upd=3,lam=.003,chk=0,up=4,dn=1,rf=0,kp=.5,cf=2
+# d7_O50 stopped
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 M0=2 d8_T20.log edit6.py 0 60 1500 d8_T r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,lam=.003,chk=0,up=4,js=1 mb=1,irl=1,wg=3,r=.5,upd=3,lam=.003,chk=0,up=1,js=1 mb=1,irl=1,wg=3,r=.5,upd=3,lam=.003,chk=0,up=4,js=1,kp=.5,rf=4
+SRC=../lafan_g1_20261227/lafB.npz RP=16 AB=1 M0=2 d8_O50.log edit6.py 0 40 1500 d8_O r2_c2.pt "24 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,lam=.003,chk=0,up=4,dn=.25,mn=1,rf=8,kp=.5,cf=4,js=1 mb=1,irl=1,wg=3,r=.5,upd=3,lam=.003,chk=0,up=4,rf=8,kp=.5,cf=4
+SRC=../lafan_g1_20261227/htb.npz RP=16 PLANT=load=4.8,fric=0.53,kp=0.97,kd=1.17,arm=1.11,com=-0.013,lat=2 AB=1 M0=1 d7_P4.log edit6.py 0 60 1500 d7_P4 r2_c2.pt "7 1 1" mb=1,irl=1,wg=3,upd=3,chk=0,lam=.03,r=.3,up=1 mb=1,irl=1,wg=3,upd=3,chk=0,lam=.01,r=.3,up=1 mb=1,irl=1,wg=3,upd=3,chk=0,lam=.01,r=.5,up=4,dn=.25,mn=1,rf=3,kp=.5
+SRC=../lafan_g1_20261227/htb.npz RP=16 PLANT=load=1.5,fric=0.88,kp=0.98,kd=0.84,arm=1.28,com=-0.008,lat=1 AB=1 M0=1 d7_P5.log edit6.py 0 60 1500 d7_P5 r2_c2.pt "7 1 1" mb=1,irl=1,wg=3,upd=3,chk=0,lam=.03,r=.3,up=1 mb=1,irl=1,wg=3,upd=3,chk=0,lam=.01,r=.3,up=1 mb=1,irl=1,wg=3,upd=3,chk=0,lam=.01,r=.5,up=4,dn=.25,mn=1,rf=3,kp=.5
+SRC=../lafan_g1_20261227/htb.npz RP=16 PLANT=load=0.4,fric=0.51,kp=0.86,kd=1.13,arm=1.43,com=0.015,lat=3 AB=1 M0=1 d7_P6.log edit6.py 0 60 1500 d7_P6 r2_c2.pt "7 1 1" mb=1,irl=1,wg=3,upd=3,chk=0,lam=.03,r=.3,up=1 mb=1,irl=1,wg=3,upd=3,chk=0,lam=.01,r=.3,up=1 mb=1,irl=1,wg=3,upd=3,chk=0,lam=.01,r=.5,up=4,dn=.25,mn=1,rf=3,kp=.5
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 M0=2 c3_a.log edit5.py 0 60 1500 c3_F r2_c2.pt "3 3 2" mb=1,irl=1,wg=3,r=.5,upd=3,cj=1,chk=8,nb=4,lam=.003/.03/.3,up=1 mb=1,irl=1,wg=3,r=.5,upd=3,cj=1,chk=8,nb=4,lam=.003/.03/.3,up=4
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 M0=2 c3_b.log edit5.py 0 60 1500 c3_ilc r2cm_1000_0.3.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,cj=1,chk=8,nb=4,lam=.003,up=1,upd=0
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 M0=2 d9_T20_1.log edit7.py 0 60 1500 d9_T1 r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,kp=.5,rf=4,cf=2,lam=.003,up=4,dn=.25,mn=1
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 M0=2 d9_T20_2.log edit7.py 0 60 1500 d9_T2 r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,kp=.5,rf=4,cf=2,lam=.003,up=4,dn=.25,mn=1,ms=.2
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 M0=2 d9_T20_3.log edit7.py 0 60 1500 d9_T3 r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,kp=.5,rf=4,cf=2,lam=.003,up=4
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 M0=2 d9_T20_4.log edit7.py 0 60 1500 d9_T4 r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,kp=.5,rf=4,cf=2,lam=.003,up=4,ms=.2,bt=10
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 M0=2 d9_T20_5.log edit7.py 0 60 1500 d9_T5 r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,kp=.5,lam=.003,up=4,rf=4,cf=0,ms=.2,bt=10
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 M0=2 d9_T20_6.log edit7.py 0 60 1500 d9_T6 r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,kp=.5,lam=.003,up=4,rf=0,cf=0,ms=.2,bt=10
+SRC=../lafan_g1_20261227/lafB.npz RP=16 AB=1 M0=2 d9_O50_5.log edit7.py 0 40 1500 d9_O5 r2_c2.pt "24 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,kp=.5,lam=.003,up=4,rf=4,cf=0,ms=.2,bt=10
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 M0=1 d9_T7_5.log edit7.py 0 60 1500 d9_T7 r2_c2.pt "6 1 1" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,kp=.5,up=4,cf=0,ms=.2,bt=10,lam=.003,rf=2
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 M0=2 d9_T20_7.log edit7.py 0 60 1500 d9_T7r r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,lam=.003,rf=4
+SRC=../lafan_g1_20261227/lafB.npz RP=16 AB=1 M0=2 d9_O50_7.log edit7.py 0 40 1500 d9_O7 r2_c2.pt "24 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,lam=.003,rf=4
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 M0=2 d9_T20_8.log edit7.py 0 60 1500 d9_T8 r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=.003,rf=4
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 M0=1 d9_T7_8.log edit7.py 0 60 1500 d9_T78 r2_c2.pt "6 1 1" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=.003,rf=2
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 M0=1 d9_T7_8b.log edit7.py 0 60 1500 d9_T78 r2_c2.pt "6 1 1" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=.003,rf=0
+SRC=../lafan_g1_20261227/lafB.npz RP=16 AB=1 M0=2 d9_O50_8.log edit7.py 0 40 1500 d9_O8 r2_c2.pt "24 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=.003,rf=4
+SRC=../lafan_g1_20261227/htb.npz RP=16 PLANT=load=4.8,fric=0.53,kp=0.97,kd=1.17,arm=1.11,com=-0.013,lat=2 AB=1 M0=1 d9_P4_8.log edit7.py 0 60 1500 d9_P4r r2_c2.pt "7 1 1" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=.03,rf=0
+SRC=../lafan_g1_20261227/htb.npz RP=16 PLANT=load=1.5,fric=0.88,kp=0.98,kd=0.84,arm=1.28,com=-0.008,lat=1 AB=1 M0=1 d9_P5_8.log edit7.py 0 60 1500 d9_P5r r2_c2.pt "7 1 1" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=.03,rf=0
+SRC=../lafan_g1_20261227/htb.npz RP=16 PLANT=load=0.4,fric=0.51,kp=0.86,kd=1.13,arm=1.43,com=0.015,lat=3 AB=1 M0=1 d9_P6_8.log edit7.py 0 60 1500 d9_P6r r2_c2.pt "7 1 1" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=.03,rf=0
+X=1 iv5.log cm3.py /dev/shm/xr31/bm /dev/shm/xr31/bm all r2cmall .003,.03,.3 ols
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 e1_one.log one.py 0 60 1500 e1_one r2_c2.pt "1 1,2,4,10" mb=1,irl=1,wg=3,r=.5,lam=.003 mb=1,irl=1,wg=3,r=.5,lam=.03
+SRC=../lafan_g1_20261227/htb.npz RP=16 PLANT=load=4.8,fric=0.53,kp=0.97,kd=1.17,arm=1.11,com=-0.013,lat=2 AB=6 e2_P4_1.log wcem2.py 0 60 1500 e2_P4 r2_c2.pt "1 7" el=w,s=.1,nd=40 el=w,s=.1,nd=10 el=w,s=.2,nd=40 el=w,s=.2,nd=10 el=w,s=.4,nd=40 el=w,s=.4,nd=10
+SRC=../lafan_g1_20261227/htb.npz RP=16 PLANT=load=4.8,fric=0.53,kp=0.97,kd=1.17,arm=1.11,com=-0.013,lat=2 AB=6 e2_P4_2.log wcem2.py 0 60 1500 e2_P4 r2_c2.pt "2 3" el=w,s=.1,nd=40 el=w,s=.1,nd=10 el=w,s=.2,nd=40 el=w,s=.2,nd=10 el=w,s=.4,nd=40 el=w,s=.4,nd=10
+SRC=../lafan_g1_20261227/htb.npz RP=16 PLANT=load=4.8,fric=0.53,kp=0.97,kd=1.17,arm=1.11,com=-0.013,lat=2 AB=6 e2_P4_3.log wcem2.py 0 60 1500 e2_P4 r2_c2.pt "3 2" el=w,s=.1,nd=40 el=w,s=.1,nd=10 el=w,s=.2,nd=40 el=w,s=.2,nd=10 el=w,s=.4,nd=40 el=w,s=.4,nd=10
+SRC=../lafan_g1_20261227/htb.npz RP=16 PLANT=load=1.5,fric=0.88,kp=0.98,kd=0.84,arm=1.28,com=-0.008,lat=1 AB=6 e2_P5_1.log wcem2.py 0 60 1500 e2_P5 r2_c2.pt "1 7" el=w,s=.1,nd=40 el=w,s=.1,nd=10 el=w,s=.2,nd=40 el=w,s=.2,nd=10 el=w,s=.4,nd=40 el=w,s=.4,nd=10
+SRC=../lafan_g1_20261227/htb.npz RP=16 PLANT=load=1.5,fric=0.88,kp=0.98,kd=0.84,arm=1.28,com=-0.008,lat=1 AB=6 e2_P5_2.log wcem2.py 0 60 1500 e2_P5 r2_c2.pt "2 3" el=w,s=.1,nd=40 el=w,s=.1,nd=10 el=w,s=.2,nd=40 el=w,s=.2,nd=10 el=w,s=.4,nd=40 el=w,s=.4,nd=10
+SRC=../lafan_g1_20261227/htb.npz RP=16 PLANT=load=1.5,fric=0.88,kp=0.98,kd=0.84,arm=1.28,com=-0.008,lat=1 AB=6 e2_P5_3.log wcem2.py 0 60 1500 e2_P5 r2_c2.pt "3 2" el=w,s=.1,nd=40 el=w,s=.1,nd=10 el=w,s=.2,nd=40 el=w,s=.2,nd=10 el=w,s=.4,nd=40 el=w,s=.4,nd=10
+SRC=../lafan_g1_20261227/htb.npz RP=16 PLANT=load=0.4,fric=0.51,kp=0.86,kd=1.13,arm=1.43,com=0.015,lat=3 AB=6 e2_P6_1.log wcem2.py 0 60 1500 e2_P6 r2_c2.pt "1 7" el=w,s=.1,nd=40 el=w,s=.1,nd=10 el=w,s=.2,nd=40 el=w,s=.2,nd=10 el=w,s=.4,nd=40 el=w,s=.4,nd=10
+SRC=../lafan_g1_20261227/htb.npz RP=16 PLANT=load=0.4,fric=0.51,kp=0.86,kd=1.13,arm=1.43,com=0.015,lat=3 AB=6 e2_P6_2.log wcem2.py 0 60 1500 e2_P6 r2_c2.pt "2 3" el=w,s=.1,nd=40 el=w,s=.1,nd=10 el=w,s=.2,nd=40 el=w,s=.2,nd=10 el=w,s=.4,nd=40 el=w,s=.4,nd=10
+SRC=../lafan_g1_20261227/htb.npz RP=16 PLANT=load=0.4,fric=0.51,kp=0.86,kd=1.13,arm=1.43,com=0.015,lat=3 AB=6 e2_P6_3.log wcem2.py 0 60 1500 e2_P6 r2_c2.pt "3 2" el=w,s=.1,nd=40 el=w,s=.1,nd=10 el=w,s=.2,nd=40 el=w,s=.2,nd=10 el=w,s=.4,nd=40 el=w,s=.4,nd=10
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 M0=2 e3_cm003.log edit7.py 0 60 1500 e3_cm r2cm_1000_0.3.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,rf=4,lam=.003
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 M0=2 e3_cm01.log edit7.py 0 60 1500 e3_cm r2cm_1000_0.3.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,rf=4,lam=.01
+SRC=../lafan_g1_20261227/htb.npz RP=16 AB=1 M0=2 e3_cm03.log edit7.py 0 60 1500 e3_cm r2cm_1000_0.3.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,rf=4,lam=.03
+GB=128 FBK=1 g7.log gen3iv.py /dev/shm/xr31/bmiv 7 6 r2_b2.pt
+SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 SEED=100 SAVE=1 AB=1 M0=2 b3_1s100.log edit7.py 0 60 1500 b3_Hs100 r2_c2.pt "24 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=0.003,rf=4 none
+SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 SEED=100 AB=1 M0=2 b3_2s100.log edit7.py 0 60 1500 b3_Hs100 r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=0.003,rf=4
+SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 SEED=100 AB=1 M0=1 b3_3s100.log edit7.py 0 60 1500 b3_Hs100 r2_c2.pt "6 1 1" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=0.003,rf=0
+SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 MB=5 FB=.8/.3 b3_4.log ../pilot30/e2i2.py 0 60 1500 b3_Hws ../pilot29/rjx.pt ref@seq:4,80,40,20 ref@icem:8,40,140,.6,0 ref@icem:4,18,140,.6,0
+SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 SAVE=1 AB=1 SNAP=1,2,4,8,16 b3_5.log wcem2.py 0 60 1500 b3_Hcem r2_c2.pt "16 40" el=w,s=.4,nd=40
+SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 AB=1 M0=2 b3_8.log edit5.py 0 60 1500 b3_Hold r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,cj=1,lam=.003,up=1
+SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 AB=1 M0=2 b3_9.log edit5.py 0 60 1500 b3_Hold r2_c2.pt "24 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,cj=1,lam=.003,up=1
+SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 AB=1 M0=2 b3_10.log edit7.py 0 60 1500 b3_Hcm r2cm_1000_0.3.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=0.001,rf=4
+SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 SEED=201 AB=1 M0=2 b3_1s201.log edit7.py 0 60 1500 b3_Hs201 r2_c2.pt "24 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=0.003,rf=4
+SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 SEED=201 AB=1 M0=2 b3_2s201.log edit7.py 0 60 1500 b3_Hs201 r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=0.003,rf=4
+SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 SEED=201 AB=1 M0=1 b3_3s201.log edit7.py 0 60 1500 b3_Hs201 r2_c2.pt "6 1 1" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=0.003,rf=0
+SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 SEED=202 AB=1 M0=2 b3_1s202.log edit7.py 0 60 1500 b3_Hs202 r2_c2.pt "24 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=0.003,rf=4
+SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 SEED=202 AB=1 M0=2 b3_2s202.log edit7.py 0 60 1500 b3_Hs202 r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=0.003,rf=4
+SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 SEED=202 AB=1 M0=1 b3_3s202.log edit7.py 0 60 1500 b3_Hs202 r2_c2.pt "6 1 1" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=0.003,rf=0
+SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 AB=1 SAVE=1 PRED=pe.pt b3_Z.log one.py 0 60 1500 b3_zero r2_ref.pt "0 2" mb=1,irl=1,wg=3,r=.5,lam=.03
+SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 AB=1 M0=2 b3_11.log edit7.py 0 60 1500 b3_Hcu r2cm_1000_0.3.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=0.001,rf=4,upd=0
+SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 AB=1 M0=2 b3_12.log edit7.py 0 60 1500 b3_Hca r2cmall_all_0.03.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=0.001,rf=4
+SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 SEED=201 AB=2 M0=2 b3_A5s201.log edit7.py 0 60 1500 b3_Avars201 r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=0.003,rf=4,up=1,dn=1,da=0,ab=lam mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=0.003,rf=4,js=0,ab=js
+SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 SEED=201 AB=2 M0=2 b3_A6s201.log edit7.py 0 60 1500 b3_Avars201 r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=0.003,rf=4,rf=0,ab=rf mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=0.003,rf=4,kp=0,ab=kp
+SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 SEED=201 AB=3 M0=2 b3_A4s201.log edit7.py 0 60 1500 b3_Avars201 r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=0.003,rf=4,upd=0,ab=upd mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=0.003,rf=4,irl=0,ab=irl mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=0.003,rf=4,wl=0,ab=wl
+SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 SEED=201 AB=1 M0=2 b3_A1s201.log edit7.py 0 60 1500 b3_Afbs201 r2_fb.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=0.003,rf=4
+SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 SEED=201 AB=1 M0=2 b3_A2s201.log edit7.py 0 60 1500 b3_Anfs201 r2_nf.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=0.003,rf=4
+SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 SEED=201 AB=1 NOFB=1 M0=2 b3_A3s201.log edit7.py 0 60 1500 b3_Anofbs201 r2_c2.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=0.003,rf=4
+
+
+SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 SEED=100 AB=1 M0=2 b3x_100.log edit7.py 0 60 1500 b3x_H100 r2_c2.pt "49 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=0.003,rf=4
+SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 MB=5 FB=.8/.3 b3x_ws.log ../pilot30/e2i2.py 0 60 1500 b3x_Hws ../pilot29/rjx.pt ref@icem:8,160,140,.6,0
+SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 SEED=100 AB=1 M0=2 b3x_100.log edit7.py 0 60 1500 b3x_H100 r2_c2.pt "49 1 2" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=0.003,rf=4
+SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 MB=5 FB=.8/.3 b3x_ws.log ../pilot30/e2i2.py 0 60 1500 b3x_Hws ../pilot29/rjx.pt ref@icem:8,160,140,.6,0
+SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 SEED=202 AB=1 M0=2 b3y_5b202.log edit7.py 0 60 1500 b3y_al202 r2_al.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=.003,rf=4,upd=3
+SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 SEED=201 AB=1 M0=2 b3y_5b201.log edit7.py 0 60 1500 b3y_al201 r2_al.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=.003,rf=4,upd=3
+SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 SEED=202 AB=1 M0=2 b3y_5a202.log edit7.py 0 60 1500 b3y_al202 r2_al.pt "24 1 2" mb=1,irl=1,wg=3,r=.5,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=.003,rf=4,upd=3
+SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 SEED=201 AB=1 M0=2 b3y_5a201.log edit7.py 0 60 1500 b3y_al201 r2_al.pt "24 1 2" mb=1,irl=1,wg=3,r=.5,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=.003,rf=4,upd=3
+TRK=h SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 SEED=201 AB=1 M0=2 b3y_5b201_h.log edit7.py 0 60 1500 b3y_al201_h r2h_al.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=.003,rf=4,upd=3
+TRK=h SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 SEED=202 AB=1 M0=2 b3y_5a202_h.log edit7.py 0 60 1500 b3y_al202_h r2h_al.pt "24 1 2" mb=1,irl=1,wg=3,r=.5,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=.003,rf=4,upd=3
+TRK=h SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 SEED=202 AB=1 M0=2 b3y_5b202_h.log edit7.py 0 60 1500 b3y_al202_h r2h_al.pt "9 1 2" mb=1,irl=1,wg=3,r=.5,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=.003,rf=4,upd=3
+FT=24 TT=12 SRC=../lafan_g1_20261227/g1m.npz smr1.log info_dir.py 0 4 1000 smr1 r2_ref.pt 1 vec D3 D8 D70 d64:nd=3,sg=1 d64:nd=3,sg=1,syn=1 d64:nd=8,sg=1,syn=1
+FT=24 TT=12 SRC=../lafan_g1_20261227/g1m.npz smr1.log info_dir.py 0 4 1000 smr1 r2_ref.pt 1 vec D3 D8 D70 d64:nd=3,sg=1 d64:nd=3,sg=1,syn=1 d64:nd=8,sg=1,syn=1
+FT=24 TT=12 TRK=h SRC=../lafan_g1_20261227/g1m.npz r1_h.log info_dir.py 0 43 1000 r1_h r2h_ref.pt 1 D3 D8 d64:nd=3,sg=1 d64:nd=3,sg=.3 d64:nd=8,sg=1 s64:nd=8,sg=1,rho=1,syn=1 s64:nd=8,sg=1,rho=1,syn=2
+FT=24 TT=12 TRK=h SRC=../lafan_g1_20261227/g1m.npz r2_h.log info_dir.py 0 43 1000 r2_h r2h_ref.pt 1 s16:nd=3,sg=1,rho=1 s16:nd=3,sg=.3,rho=1 d16:nd=3,sg=1 s256:nd=3,sg=1,rho=1 s256:nd=3,sg=.3,rho=1 d256:nd=3,sg=1
+FT=24 TT=12 TRK=h SRC=../lafan_g1_20261227/g1m.npz r3_h.log info_dir.py 0 43 1000 r3_h r2h_ref.pt 1 s64:nd=3,sg=1,rho=1,st=2 s64:nd=3,sg=1,rho=1,st=4 s64:nd=3,sg=1,rho=1,st=8 d64:nd=3,sg=1,st=2 d64:nd=3,sg=1,st=4 d64:nd=3,sg=1,st=8
+ROUNDS=4 FT=24 TT=12 TRK=h SRC=../lafan_g1_20261227/g1m.npz r4_h.log info_dir.py 0 43 1000 r4_h r2h_ref.pt 4 vec D3 s16:nd=3,sg=1,rho=1 d16:nd=3,sg=1 s16:nd=3,sg=1,rho=1,st=4 d16:nd=3,sg=1,st=4
+NZ=1,5 TRK=h SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 PLANT=load=2.3,fric=0.87,kp=1.17,kd=1.12,arm=1.10,com=0.016,lat=3 AB=1 M0=1 nza_P7_h.log edit9.py 0 60 1500 nza_P7_h r2h_c2.pt "7 1 1" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=0.03,rf=0
+NZ=1,5 TRK=h SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 PLANT=load=4.2,fric=0.74,kp=0.90,kd=1.20,arm=1.25,com=-0.019,lat=3 AB=1 M0=1 nza_P8_h.log edit9.py 0 60 1500 nza_P8_h r2h_c2.pt "7 1 1" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=0.03,rf=0
+NZ=1,5 TRK=h SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 PLANT=load=6.0,fric=0.53,kp=0.82,kd=1.29,arm=1.27,com=-0.013,lat=0 AB=1 M0=1 nza_P9_h.log edit9.py 0 60 1500 nza_P9_h r2h_c2.pt "7 1 1" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=0.03,rf=0
+NZ=1,5 TRK=h SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 PLANT=load=2.2,fric=0.58,kp=0.96,kd=1.30,arm=0.93,com=0.023,lat=3 AB=1 M0=1 nza_P10_h.log edit9.py 0 60 1500 nza_P10_h r2h_c2.pt "7 1 1" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=0.03,rf=0
+NZ=1,5 TRK=h SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 PLANT=load=0.2,fric=1.15,kp=0.89,kd=1.03,arm=1.48,com=0.004,lat=0 AB=1 M0=1 nza_P11_h.log edit9.py 0 60 1500 nza_P11_h r2h_c2.pt "7 1 1" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=0.03,rf=0
+NZ=3,10 TRK=h SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 PLANT=load=2.3,fric=0.87,kp=1.17,kd=1.12,arm=1.10,com=0.016,lat=3 AB=1 M0=1 nzb_P7_h.log edit9.py 0 60 1500 nzb_P7_h r2h_c2.pt "7 1 1" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=0.03,rf=0
+NZ=3,10 TRK=h SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 PLANT=load=4.2,fric=0.74,kp=0.90,kd=1.20,arm=1.25,com=-0.019,lat=3 AB=1 M0=1 nzb_P8_h.log edit9.py 0 60 1500 nzb_P8_h r2h_c2.pt "7 1 1" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=0.03,rf=0
+NZ=3,10 TRK=h SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 PLANT=load=6.0,fric=0.53,kp=0.82,kd=1.29,arm=1.27,com=-0.013,lat=0 AB=1 M0=1 nzb_P9_h.log edit9.py 0 60 1500 nzb_P9_h r2h_c2.pt "7 1 1" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=0.03,rf=0
+NZ=3,10 TRK=h SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 PLANT=load=2.2,fric=0.58,kp=0.96,kd=1.30,arm=0.93,com=0.023,lat=3 AB=1 M0=1 nzb_P10_h.log edit9.py 0 60 1500 nzb_P10_h r2h_c2.pt "7 1 1" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=0.03,rf=0
+NZ=3,10 TRK=h SRC=../lafan_g1_20261227/htc.npz RP=64 J1=1 PLANT=load=0.2,fric=1.15,kp=0.89,kd=1.03,arm=1.48,com=0.004,lat=0 AB=1 M0=1 nzb_P11_h.log edit9.py 0 60 1500 nzb_P11_h r2h_c2.pt "7 1 1" mb=1,irl=1,wg=3,r=.5,upd=3,chk=0,js=1,up=4,dn=.25,mn=1,kp=.5,fs=1,po=1e6,da=8,lam=0.03,rf=0

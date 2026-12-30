@@ -1,0 +1,10 @@
+GB=128 g8.log gen3iv.py /dev/shm/xr31/bmex 7 6 r2_b2.pt
+X=1 iv1.log cm3.py /dev/shm/xr31/bmiv /dev/shm/xr31/bmex 1000,10000,all r2cmiv .03,.3 iv
+X=1 iv2.log cm3.py /dev/shm/xr31/bmiv /dev/shm/xr31/bmex 1000,10000,all r2cmfb .03,.3 ols
+X=1 iv3.log cm3.py /dev/shm/xr31/bmex /dev/shm/xr31/bmex 1000,10000,all r2cmex .03,.3 ols
+RMAX=0 iv4.log cm3.py /dev/shm/xr31/bm /dev/shm/xr31/bm 1000,10000,all r2cms0 .03,.3 ols
+NRUN=4 NHID=4096 RANK=1536 LR=6e-4 RMAX=0 t13.log tr3.py r2_s0.pt 50000 /dev/shm/xr31/bm4
+NRUN=4 NHID=4096 RANK=1536 LR=6e-4 MASK=ref t14.log tr3.py r2_ref.pt 50000 /dev/shm/xr31/bm4
+NRUN=4 NHID=4096 RANK=1536 LR=6e-4 MASK=e t15.log tr3.py r2_noe.pt 50000 /dev/shm/xr31/bm4
+GB=2048 g9.log gen_e.py /dev/shm/xr31/em 21 40 r2_b2.pt
+X=1 te.log tr_e.py pe.pt 30000 /dev/shm/xr31/em

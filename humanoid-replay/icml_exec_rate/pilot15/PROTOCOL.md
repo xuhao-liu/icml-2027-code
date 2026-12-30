@@ -1,0 +1,16 @@
+# Pilot 15: how much one pass of a parallel search can do (fixed 2026-12-26 before the confirmation runs)
+Why. The account "p passes = p log2(N/Ne) bits" of pilot 12 is mathematically wrong (KL has no triangle inequality); both reviewers said so. This is the corrected account.
+Proposition (move per pass). Keeping Ne of N fresh candidates by any rule gives a kept candidate a law r with dr/dq <= N/Ne, so KL(r||q) <= ln(N/Ne). By Donsker-Varadhan the expected elite mean moves by at most sqrt(2 ln(N/Ne)) proposal standard deviations, and these moves do add over passes (joint covariance capped). When g windows are selected together, the bound covers the sum of their g squared moves, so each window gets 1/sqrt(g) of it.
+Theorem (information budget). An optimizer that only sees which candidates were kept gains at most log2 C(N,Ne) bits per selection. K windows selected separately gain K times as much per pass as one whole-motion selection, so the rate-distortion lower bound on the number of passes is K times lower.
+Seen before this file (design clips 0-7, HoloMotion v2.0): g = 2, 5, 50 follow p/sqrt(g) with 2.8% mean error (rivals 12.8% and 17.1%), first-pass progress 0.68, 0.45, 0.13 against 0.71, 0.45, 0.14; best exponent 0.44 [0.40,0.64]. `sdes` (direct measurement of the move) had not printed any number.
+## Test 1, group law
+grp.py, N = 40, Ne = 9, 8 passes, g = 1, 2, 5, 10, 25, 50, 24 new clips of 20 s: numbers 72-95 for HoloMotion v2.0 and the same clips for Humanoid-GPT. Prediction without free parameters: the error after p passes at group size g equals the g = 1 error after p/sqrt(g) passes.
+PASS per tracker (score_g.py): mean relative error over g and p at most 5%, at most half of each rival (p/g and p), and the 95% interval of the best exponent inside [0.35,0.65].
+## Test 2, direct measurement of the move
+shift.py on the same new clips (16 of them, 72-87), at the unedited motion: slope of log delta^2 against log g inside [-1.15,-0.85] including its 95% interval, and delta^2 never above the bound 2 ln(N/Ne)/g.
+Reported, no rule: the width N (selection intensity law against log law against proportional).
+If test 1 fails on HoloMotion, information theory is dropped from the topic. If it fails only on Humanoid-GPT, the law is stated for one tracker.
+# Verdicts (2026-12-26)
+Test 1 (error follows p/sqrt(g)) FAIL on both trackers. HoloMotion: mean error 2.9% (bits rule 5.7%, passes 16.6%), but the best exponent is 0.64 [0.54,0.76], outside the frozen interval. Humanoid-GPT: 5.1% against 2.8% for the rival p/g, exponent 1.04 [0.58,1.30]. Large groups progress more slowly than 1/sqrt(g): the noise of the elite mean costs the same for every g.
+Test 2 (the expected move itself) PASS on both. Slope of log delta^2 against log g: HoloMotion -0.938 [-1.012,-0.867], Humanoid-GPT -0.940 [-1.007,-0.879]; never above the bound (0.64 and 0.78 against 2.98 at g = 1). Width: the ratio to N=40 is 0.44, 1.61, 2.22 at N = 20, 80, 160 on HoloMotion against 0.42, 1.65, 2.34 from normal order statistics.
+Consequence by the frozen rule: information theory may not be sold as a law for the search error. What stays is the proposition (upper bound on the move, verified directly) and the counting theorem (mathematics, no claim of a fitted law).

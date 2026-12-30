@@ -1,0 +1,1 @@
+date; CUDA_VISIBLE_DEVICES= ../py2 cmpg.py bl_Gws.json dg9.json dg11.json dg12.json dg13.json dg14.json dj1.json dj2.json | tail -n +4;  CUDA_VISIBLE_DEVICES= ../py2 cmpg.py bl_Gws_h.json dg9_h.json dg11_h.json dg12_h.json dg13_h.json dg14_h.json dj1_h.json dj2_h.json | tail -n +4; sh g.sh dh*.log di*.log dj3*.log dj4*.log dp0*.log; tail -qn1 q2.done q3.done | cut -c1-110

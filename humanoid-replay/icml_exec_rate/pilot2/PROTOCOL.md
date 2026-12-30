@@ -1,0 +1,11 @@
+# Pilot 2: can a closed-loop humanoid rollout be computed in parallel over time? (fixed 2026-12-26 before any result)
+Observation from pilot 1 (floor.log). Two runs of the same motion that start 1e-6 to 3e-2 rad apart end up equally far apart, 1.6-1.9 cm RMS over 14 body points: small differences grow, large ones shrink. The loop is locally unstable, so no method can reproduce one exact trajectory in parallel. But it forgets where it started.
+Claim. A long rollout can be split into segments that all start at once from the reference pose (a free draft of the future state), each with a short burn-in that is thrown away. The stitched rollout is as close to a sequential rollout as two sequential rollouts are to each other.
+System: G1, MuJoCo Warp, frozen HoloMotion v2.0 with its 32-step memory, 50 Hz. Clips of at least 30 s from val.npz and train.npz and ht640.npz; first 1500 frames.
+A, B, B2: sequential runs from frame 1, starts differ by 1e-4 rad noise. floor(t) = RMS body-point difference A-B.
+Stitched(tau, S): segment k covers [kS,(k+1)S), starts from the reference state at kS-tau with empty policy memory, frames before kS are dropped. S = 2 s. tau in {0,.25,.5,1,2,3,4} s.
+Clips: those that A, B and B2 complete are used for distances; completion is compared on all clips.
+Measures: (1) excess = RMS(stitched-A)/RMS(B-A) over frames after 4 s; (2) jump at the seams relative to RMS(B-A); (3) distribution of tracking error, joint speed, foot height and horizontal displacement per 2 s: two-sample KS distance stitched-A against the same for B-A; (4) completion agreement with A against B-A agreement; (5) sequential depth (tau+S)/T and wall-clock.
+GO: some tau <= 3 s has excess <= 1.10 with clip-bootstrap upper bound <= 1.15, completion agreement not more than 2 points below B-A agreement, no KS distance more than 0.02 above the B-A one, and depth reduction >= 5x at 30 s.
+Exact control: segments restarted from the previous pass's end states (parareal without a coarse model). Report the number of passes needed to come within 0.1 cm of A, and to come within 1.10 of the floor. If the first number is not at least 3 times the second, the "law but not trajectory" claim is not supported.
+STOP if no tau <= 3 s meets the excess rule.
